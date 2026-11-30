@@ -1,70 +1,18 @@
 {
-  "generated_at": "2026-11-30T15:43:31+08:00",
+  "generated_at": "2026-11-30T19:42:43+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-11-30T15:38:24.406284+08:00",
+    "generated_at": "2026-11-30T19:37:15.423104+08:00",
     "date": "2026-11-30",
     "turnover_yi": 23473.6,
-    "sentiment_score": 70,
-    "sentiment_label": "偏热",
+    "sentiment_score": 80,
+    "sentiment_label": "过热",
     "up_count": 249,
     "down_count": 80,
     "advance_decline_ratio": 3.11,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3674.49,
-        "pct": 1.89
-      },
-      {
-        "name": "深证成指",
-        "close": 11153.74,
-        "pct": 3.14
-      },
-      {
-        "name": "创业板指",
-        "close": 2542.18,
-        "pct": 4.02
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "半导体",
-        "pct": 7.56,
-        "net_in_yi": 62.8
-      },
-      {
-        "name": "自动化设备",
-        "pct": 7.4,
-        "net_in_yi": 23.0
-      },
-      {
-        "name": "电子化学品",
-        "pct": 7.33,
-        "net_in_yi": -1.1
-      },
-      {
-        "name": "影视院线",
-        "pct": 6.52,
-        "net_in_yi": 9.1
-      },
-      {
-        "name": "通用设备",
-        "pct": 6.26,
-        "net_in_yi": 11.6
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-11-30",
-      "shares_date": "2026-11-27",
-      "is_today": true,
-      "activity": "放量",
-      "ratio_vs_median": 2.28,
-      "tier1_turnover_yi": 214.9,
-      "confirmed_creation_yi": 97.5,
-      "stance": "护盘确认",
-      "confidence": "high"
-    }
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
   "watchlist": [
     {
@@ -160,14 +108,14 @@
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-11-30 15:39:58",
+    "generated_at": "2026-11-30 19:39:16",
     "range": "2026-11-24 ~ 2026-11-30",
     "kpi": {
-      "total": 17968,
-      "themed": 7428,
+      "total": 18642,
+      "themed": 7758,
       "avg_impact": 0.411,
-      "pos": 4960,
-      "neg": 3844,
+      "pos": 5174,
+      "neg": 3936,
       "alerts": 100,
       "sources": 39
     },
@@ -217,6 +165,17 @@
         ]
       },
       {
+        "ts": "2026-11-30 16:13",
+        "source": "东财全球资讯",
+        "title": "国货航：副总裁王洪岩被立案审查调查并实施留置",
+        "impact": 0.767,
+        "sentiment": -0.867,
+        "theme": true,
+        "symbols": [
+          "001391"
+        ]
+      },
+      {
         "ts": "2026-11-26 20:26",
         "source": "富途牛牛",
         "title": "农业银行已与近200家上市公司达成合作意向，签订股票回购增持贷款合同超1500亿元",
@@ -247,17 +206,6 @@
         "theme": true,
         "symbols": [
           "300201"
-        ]
-      },
-      {
-        "ts": "2026-11-24 21:03",
-        "source": "财联社",
-        "title": "中信建投：AI科研取得突破 办公Agent需求增长",
-        "impact": 0.763,
-        "sentiment": 0.813,
-        "theme": true,
-        "symbols": [
-          "601066"
         ]
       }
     ],
@@ -320,15 +268,15 @@
       }
     ],
     "warnings": [
-      "2026-11-24 英文条目 1220 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
+      "2026-11-24 英文条目 1221 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
       "2026-11-25 英文条目 1255 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
     ]
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-11-30T15:38:24.406284+08:00",
-    "brief_at": "2026-11-30 15:42:40",
-    "watchlist_at": "2026-11-30T15:32:30.751661+08:00",
-    "news_at": "2026-11-30 15:39:58"
+    "sentiment_at": "2026-11-30T19:37:15.423104+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-11-30T19:31:51.679712+08:00",
+    "news_at": "2026-11-30 19:39:16"
   }
 }

@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-30T13:47:49+08:00",
+  "generated_at": "2026-11-30T14:07:09+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-11-30T13:46:50.073100+08:00",
+    "generated_at": "2026-11-30T14:06:11.532777+08:00",
     "date": "2026-11-30",
-    "turnover_yi": 18442.8,
-    "sentiment_score": 60,
-    "sentiment_label": "中性",
-    "up_count": 213,
-    "down_count": 115,
-    "advance_decline_ratio": 1.85,
+    "turnover_yi": 19452.9,
+    "sentiment_score": 65,
+    "sentiment_label": "偏热",
+    "up_count": 235,
+    "down_count": 94,
+    "advance_decline_ratio": 2.5,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -20,95 +20,95 @@
       "name": "光迅科技",
       "price": 95.76,
       "pct": 10.01,
-      "turnover_rate": 3.9,
+      "turnover_rate": 3.92,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "002670",
-      "name": "国盛证券",
-      "price": 10.46,
-      "pct": 7.84,
-      "turnover_rate": 5.65,
-      "sw_l1": "非银金融",
-      "sw_l2": "证券Ⅱ"
-    },
-    {
-      "symbol": "600176",
-      "name": "中国巨石",
-      "price": 30.55,
-      "pct": 7.49,
-      "turnover_rate": 4.85,
-      "sw_l1": "建筑材料",
-      "sw_l2": "玻璃玻纤"
-    },
-    {
       "symbol": "002384",
       "name": "东山精密",
-      "price": 85.3,
-      "pct": 6.93,
-      "turnover_rate": 11.63,
+      "price": 87.34,
+      "pct": 9.49,
+      "turnover_rate": 12.17,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
+      "symbol": "600176",
+      "name": "中国巨石",
+      "price": 31.07,
+      "pct": 9.32,
+      "turnover_rate": 5.31,
+      "sw_l1": "建筑材料",
+      "sw_l2": "玻璃玻纤"
+    },
+    {
+      "symbol": "002670",
+      "name": "国盛证券",
+      "price": 10.49,
+      "pct": 8.14,
+      "turnover_rate": 5.72,
+      "sw_l1": "非银金融",
+      "sw_l2": "证券Ⅱ"
+    },
+    {
       "symbol": "600737",
       "name": "中粮糖业",
-      "price": 12.34,
-      "pct": 6.56,
-      "turnover_rate": 2.49,
+      "price": 12.5,
+      "pct": 7.94,
+      "turnover_rate": 2.65,
       "sw_l1": "农林牧渔",
       "sw_l2": "农产品加工"
     },
     {
-      "symbol": "002606",
-      "name": "大连电瓷",
-      "price": 11.58,
-      "pct": 5.46,
-      "turnover_rate": 4.33,
-      "sw_l1": "电力设备",
-      "sw_l2": "电网设备"
-    },
-    {
       "symbol": "300285",
       "name": "国瓷材料",
-      "price": 39.6,
-      "pct": 5.43,
-      "turnover_rate": 7.77,
+      "price": 40.39,
+      "pct": 7.53,
+      "turnover_rate": 8.22,
       "sw_l1": "电子",
       "sw_l2": "电子化学品Ⅱ"
     },
     {
       "symbol": "000657",
       "name": "中钨高新",
-      "price": 38.13,
-      "pct": 4.81,
-      "turnover_rate": 4.25,
+      "price": 38.71,
+      "pct": 6.4,
+      "turnover_rate": 4.44,
       "sw_l1": "有色金属",
       "sw_l2": "小金属"
     },
     {
-      "symbol": "603530",
-      "name": "神马电力",
-      "price": 32.69,
-      "pct": 3.25,
-      "turnover_rate": 1.06,
+      "symbol": "002606",
+      "name": "大连电瓷",
+      "price": 11.64,
+      "pct": 6.01,
+      "turnover_rate": 4.42,
       "sw_l1": "电力设备",
       "sw_l2": "电网设备"
     },
     {
-      "symbol": "002647",
-      "name": "仁东控股",
-      "price": 6.63,
-      "pct": 2.95,
-      "turnover_rate": 2.78,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
+      "symbol": "603530",
+      "name": "神马电力",
+      "price": 33.06,
+      "pct": 4.42,
+      "turnover_rate": 1.09,
+      "sw_l1": "电力设备",
+      "sw_l2": "电网设备"
+    },
+    {
+      "symbol": "600156",
+      "name": "华升股份",
+      "price": 10.94,
+      "pct": 4.09,
+      "turnover_rate": 20.68,
+      "sw_l1": "纺织服饰",
+      "sw_l2": "纺织制造"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-11-30 13:47:05",
+    "generated_at": "2026-11-30 14:06:26",
     "range": "2026-11-24 ~ 2026-11-30",
     "kpi": {
       "total": 17408,
@@ -274,9 +274,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-11-30T13:46:50.073100+08:00",
+    "sentiment_at": "2026-11-30T14:06:11.532777+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-11-30T13:42:44.373666+08:00",
-    "news_at": "2026-11-30 13:47:05"
+    "watchlist_at": "2026-11-30T14:01:49.154276+08:00",
+    "news_at": "2026-11-30 14:06:26"
   }
 }

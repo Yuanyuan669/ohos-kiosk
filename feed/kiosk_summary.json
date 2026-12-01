@@ -1,70 +1,18 @@
 {
-  "generated_at": "2026-12-01T15:43:11+08:00",
+  "generated_at": "2026-12-01T19:42:46+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-01T15:37:50.721176+08:00",
+    "generated_at": "2026-12-01T19:37:09.848752+08:00",
     "date": "2026-12-01",
     "turnover_yi": 19176.6,
-    "sentiment_score": 40,
-    "sentiment_label": "偏冷",
+    "sentiment_score": 50,
+    "sentiment_label": "中性",
     "up_count": 124,
     "down_count": 205,
     "advance_decline_ratio": 0.6,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3653.22,
-        "pct": -0.58
-      },
-      {
-        "name": "深证成指",
-        "close": 11001.46,
-        "pct": -1.37
-      },
-      {
-        "name": "创业板指",
-        "close": 2469.09,
-        "pct": -2.88
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "金属新材料",
-        "pct": 3.71,
-        "net_in_yi": 1.2
-      },
-      {
-        "name": "小金属",
-        "pct": 2.79,
-        "net_in_yi": -7.7
-      },
-      {
-        "name": "白酒",
-        "pct": 1.24,
-        "net_in_yi": 4.6
-      },
-      {
-        "name": "房地产",
-        "pct": 1.03,
-        "net_in_yi": 1.9
-      },
-      {
-        "name": "煤炭开采加工",
-        "pct": 0.86,
-        "net_in_yi": 7.8
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-12-01",
-      "shares_date": "2026-11-30",
-      "is_today": true,
-      "activity": "常态",
-      "ratio_vs_median": 0.9,
-      "tier1_turnover_yi": 44.0,
-      "confirmed_creation_yi": -35.2,
-      "stance": "放量待确认",
-      "confidence": "mid"
-    }
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
   "watchlist": [
     {
@@ -160,14 +108,14 @@
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-01 15:39:26",
+    "generated_at": "2026-12-01 19:39:08",
     "range": "2026-11-25 ~ 2026-12-01",
     "kpi": {
-      "total": 17929,
-      "themed": 7379,
+      "total": 18596,
+      "themed": 7718,
       "avg_impact": 0.409,
-      "pos": 4820,
-      "neg": 3844,
+      "pos": 5027,
+      "neg": 3944,
       "alerts": 100,
       "sources": 39
     },
@@ -192,6 +140,17 @@
         "theme": true,
         "symbols": [
           "603398"
+        ]
+      },
+      {
+        "ts": "2026-12-01 18:26",
+        "source": "财联社",
+        "title": "ST沈化：12月3日起复牌并撤销其他风险警示 证券简称变更为“沈阳化工”",
+        "impact": 0.771,
+        "sentiment": -0.744,
+        "theme": true,
+        "symbols": [
+          "000698"
         ]
       },
       {
@@ -247,18 +206,6 @@
         "theme": true,
         "symbols": [
           "601288"
-        ]
-      },
-      {
-        "ts": "2026-12-01 11:05",
-        "source": "财联社",
-        "title": "房地产板块异动拉升华远控股、万科A直线涨停",
-        "impact": 0.764,
-        "sentiment": 0.765,
-        "theme": true,
-        "symbols": [
-          "000002",
-          "600743"
         ]
       }
     ],
@@ -321,14 +268,15 @@
       }
     ],
     "warnings": [
-      "2026-11-25 英文条目 1260 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
+      "2026-11-25 英文条目 1260 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
+      "2026-11-30 英文条目 1018 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
     ]
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-01T15:37:50.721176+08:00",
-    "brief_at": "2026-12-01 15:42:16",
-    "watchlist_at": "2026-12-01T15:32:32.975190+08:00",
-    "news_at": "2026-12-01 15:39:26"
+    "sentiment_at": "2026-12-01T19:37:09.848752+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-12-01T19:31:56.862928+08:00",
+    "news_at": "2026-12-01 19:39:08"
   }
 }

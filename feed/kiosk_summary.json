@@ -1,18 +1,70 @@
 {
-  "generated_at": "2026-12-01T15:01:58+08:00",
+  "generated_at": "2026-12-01T15:43:11+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-01T15:00:57.123185+08:00",
+    "generated_at": "2026-12-01T15:37:50.721176+08:00",
     "date": "2026-12-01",
-    "turnover_yi": 19091.7,
+    "turnover_yi": 19176.6,
     "sentiment_score": 40,
     "sentiment_label": "偏冷",
     "up_count": 124,
     "down_count": 205,
     "advance_decline_ratio": 0.6,
-    "indices": [],
-    "top_sectors": [],
-    "nation_team": null
+    "indices": [
+      {
+        "name": "上证指数",
+        "close": 3653.22,
+        "pct": -0.58
+      },
+      {
+        "name": "深证成指",
+        "close": 11001.46,
+        "pct": -1.37
+      },
+      {
+        "name": "创业板指",
+        "close": 2469.09,
+        "pct": -2.88
+      }
+    ],
+    "top_sectors": [
+      {
+        "name": "金属新材料",
+        "pct": 3.71,
+        "net_in_yi": 1.2
+      },
+      {
+        "name": "小金属",
+        "pct": 2.79,
+        "net_in_yi": -7.7
+      },
+      {
+        "name": "白酒",
+        "pct": 1.24,
+        "net_in_yi": 4.6
+      },
+      {
+        "name": "房地产",
+        "pct": 1.03,
+        "net_in_yi": 1.9
+      },
+      {
+        "name": "煤炭开采加工",
+        "pct": 0.86,
+        "net_in_yi": 7.8
+      }
+    ],
+    "nation_team": {
+      "turnover_date": "2026-12-01",
+      "shares_date": "2026-11-30",
+      "is_today": true,
+      "activity": "常态",
+      "ratio_vs_median": 0.9,
+      "tier1_turnover_yi": 44.0,
+      "confirmed_creation_yi": -35.2,
+      "stance": "放量待确认",
+      "confidence": "mid"
+    }
   },
   "watchlist": [
     {
@@ -20,7 +72,7 @@
       "name": "华升股份",
       "price": 9.51,
       "pct": -10.03,
-      "turnover_rate": 13.63,
+      "turnover_rate": 13.66,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
@@ -29,25 +81,25 @@
       "name": "光迅科技",
       "price": 105.34,
       "pct": 10.0,
-      "turnover_rate": 7.46,
+      "turnover_rate": 7.48,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
       "symbol": "300308",
       "name": "中际旭创",
-      "price": 495.01,
-      "pct": -6.99,
-      "turnover_rate": 3.85,
+      "price": 494.81,
+      "pct": -7.02,
+      "turnover_rate": 3.89,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 91.7,
-      "pct": -6.72,
-      "turnover_rate": 2.44,
+      "price": 91.72,
+      "pct": -6.7,
+      "turnover_rate": 2.46,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
@@ -56,16 +108,16 @@
       "name": "指南针",
       "price": 44.59,
       "pct": -5.39,
-      "turnover_rate": 2.94,
+      "turnover_rate": 2.99,
       "sw_l1": "计算机",
       "sw_l2": "软件开发"
     },
     {
       "symbol": "603122",
       "name": "合富中国",
-      "price": 9.45,
-      "pct": -4.74,
-      "turnover_rate": 8.06,
+      "price": 9.46,
+      "pct": -4.64,
+      "turnover_rate": 8.13,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
@@ -74,48 +126,48 @@
       "name": "中钨高新",
       "price": 40.66,
       "pct": 4.15,
-      "turnover_rate": 7.85,
+      "turnover_rate": 7.92,
       "sw_l1": "有色金属",
       "sw_l2": "小金属"
     },
     {
       "symbol": "002647",
       "name": "仁东控股",
-      "price": 6.48,
-      "pct": -4.14,
-      "turnover_rate": 2.9,
+      "price": 6.5,
+      "pct": -3.85,
+      "turnover_rate": 2.91,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
+    },
+    {
+      "symbol": "002670",
+      "name": "国盛证券",
+      "price": 9.96,
+      "pct": -3.49,
+      "turnover_rate": 3.25,
+      "sw_l1": "非银金融",
+      "sw_l2": "证券Ⅱ"
     },
     {
       "symbol": "300033",
       "name": "同花顺",
       "price": 201.95,
       "pct": -3.37,
-      "turnover_rate": 2.42,
+      "turnover_rate": 2.45,
       "sw_l1": "计算机",
       "sw_l2": "软件开发"
-    },
-    {
-      "symbol": "002670",
-      "name": "国盛证券",
-      "price": 9.98,
-      "pct": -3.29,
-      "turnover_rate": 3.19,
-      "sw_l1": "非银金融",
-      "sw_l2": "证券Ⅱ"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-01 15:01:13",
+    "generated_at": "2026-12-01 15:39:26",
     "range": "2026-11-25 ~ 2026-12-01",
     "kpi": {
-      "total": 17377,
-      "themed": 7170,
-      "avg_impact": 0.41,
-      "pos": 4664,
-      "neg": 3739,
+      "total": 17929,
+      "themed": 7379,
+      "avg_impact": 0.409,
+      "pos": 4820,
+      "neg": 3844,
       "alerts": 100,
       "sources": 39
     },
@@ -212,71 +264,71 @@
     ],
     "alerts": [
       {
-        "ts": "2026-12-01 11:39:24",
-        "theme": "半导体/芯片、AI/算力、军工",
-        "impact": 0.501,
-        "score": -0.403,
-        "source": "东财全球资讯"
-      },
-      {
-        "ts": "2026-12-01 11:39:24",
-        "theme": "机器人",
-        "impact": 0.504,
-        "score": -0.417,
-        "source": "东财全球资讯"
-      },
-      {
-        "ts": "2026-12-01 11:39:24",
-        "theme": "中国外交/地缘",
-        "impact": 0.511,
-        "score": 0.286,
-        "source": "中国外交部"
-      },
-      {
-        "ts": "2026-12-01 11:39:24",
-        "theme": "央行/货币政策",
-        "impact": 0.512,
-        "score": 0.264,
-        "source": "英国央行BOE"
-      },
-      {
-        "ts": "2026-12-01 11:39:24",
-        "theme": "央行/货币政策、AI/算力",
-        "impact": 0.513,
-        "score": 0.269,
-        "source": "欧洲央行ECB"
-      },
-      {
-        "ts": "2026-12-01 11:39:24",
-        "theme": "美国宏观数据",
-        "impact": 0.513,
-        "score": 0.333,
-        "source": "美国GDP/PCE"
-      },
-      {
-        "ts": "2026-12-01 11:39:24",
+        "ts": "2026-12-01 15:08:57",
         "theme": "AI/算力",
-        "impact": 0.514,
-        "score": -0.405,
-        "source": "金十快讯"
+        "impact": 0.5,
+        "score": -0.4,
+        "source": "东财全球资讯"
       },
       {
-        "ts": "2026-12-01 11:39:24",
-        "theme": "军工、中国外交/地缘",
-        "impact": 0.515,
-        "score": -0.5,
+        "ts": "2026-12-01 15:08:57",
+        "theme": "AI/算力、券商/金融",
+        "impact": 0.5,
+        "score": 0.441,
         "source": "富途牛牛"
+      },
+      {
+        "ts": "2026-12-01 15:08:57",
+        "theme": "美联储利率、美国宏观数据",
+        "impact": 0.504,
+        "score": -0.455,
+        "source": "同花顺7x24"
+      },
+      {
+        "ts": "2026-12-01 15:08:57",
+        "theme": "原油/商品",
+        "impact": 0.507,
+        "score": 0.429,
+        "source": "东财全球资讯"
+      },
+      {
+        "ts": "2026-12-01 15:08:57",
+        "theme": "美联储利率、券商/金融、央行/货币政策、美国宏观数据",
+        "impact": 0.51,
+        "score": -0.4,
+        "source": "财联社"
+      },
+      {
+        "ts": "2026-12-01 15:08:57",
+        "theme": "AI/算力",
+        "impact": 0.515,
+        "score": -0.38,
+        "source": "彭博"
+      },
+      {
+        "ts": "2026-12-01 15:08:57",
+        "theme": "券商/金融",
+        "impact": 0.515,
+        "score": 0.5,
+        "source": "富途牛牛"
+      },
+      {
+        "ts": "2026-12-01 15:08:57",
+        "theme": "美国宏观数据",
+        "impact": 0.515,
+        "score": 0.5,
+        "source": "新浪7x24"
       }
     ],
     "warnings": [
-      "2026-11-25 英文条目 1259 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
+      "2026-11-25 英文条目 1260 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
     ]
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-01T15:00:57.123185+08:00",
-    "brief_at": "",
-    "watchlist_at": "2026-12-01T14:58:28.277284+08:00",
-    "news_at": "2026-12-01 15:01:13"
+    "sentiment_at": "2026-12-01T15:37:50.721176+08:00",
+    "brief_at": "2026-12-01 15:42:16",
+    "watchlist_at": "2026-12-01T15:32:32.975190+08:00",
+    "news_at": "2026-12-01 15:39:26"
   }
 }

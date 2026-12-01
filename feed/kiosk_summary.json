@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T09:29:08+08:00",
+  "generated_at": "2026-12-01T10:05:53+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-01T09:28:05.525096+08:00",
+    "generated_at": "2026-12-01T10:04:53.450313+08:00",
     "date": "2026-12-01",
-    "turnover_yi": 223.8,
-    "sentiment_score": 35,
+    "turnover_yi": 7584.3,
+    "sentiment_score": 40,
     "sentiment_label": "偏冷",
-    "up_count": 50,
-    "down_count": 272,
-    "advance_decline_ratio": 0.18,
+    "up_count": 131,
+    "down_count": 197,
+    "advance_decline_ratio": 0.66,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,97 +18,97 @@
     {
       "symbol": "002281",
       "name": "光迅科技",
-      "price": 101.99,
-      "pct": 6.51,
-      "turnover_rate": 0.15,
-      "sw_l1": "通信",
-      "sw_l2": "通信设备"
-    },
-    {
-      "symbol": "688183",
-      "name": "生益电子",
-      "price": 94.0,
-      "pct": -4.38,
-      "turnover_rate": 0.02,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
-    },
-    {
-      "symbol": "300308",
-      "name": "中际旭创",
-      "price": 514.0,
-      "pct": -3.42,
-      "turnover_rate": 0.04,
+      "price": 105.34,
+      "pct": 10.0,
+      "turnover_rate": 4.13,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 10.26,
-      "pct": -2.93,
-      "turnover_rate": 0.31,
+      "price": 9.92,
+      "pct": -6.15,
+      "turnover_rate": 7.05,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
-      "symbol": "600988",
-      "name": "赤峰黄金",
-      "price": 36.93,
-      "pct": -2.64,
-      "turnover_rate": 0.02,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
+      "symbol": "688183",
+      "name": "生益电子",
+      "price": 93.02,
+      "pct": -5.38,
+      "turnover_rate": 0.96,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
     },
     {
-      "symbol": "002155",
-      "name": "湖南黄金",
-      "price": 17.46,
-      "pct": -2.46,
-      "turnover_rate": 0.03,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
+      "symbol": "300285",
+      "name": "国瓷材料",
+      "price": 42.86,
+      "pct": 4.56,
+      "turnover_rate": 4.82,
+      "sw_l1": "电子",
+      "sw_l2": "电子化学品Ⅱ"
     },
     {
-      "symbol": "600176",
-      "name": "中国巨石",
-      "price": 30.51,
-      "pct": -2.37,
-      "turnover_rate": 0.05,
-      "sw_l1": "建筑材料",
-      "sw_l2": "玻璃玻纤"
+      "symbol": "300308",
+      "name": "中际旭创",
+      "price": 510.15,
+      "pct": -4.14,
+      "turnover_rate": 1.28,
+      "sw_l1": "通信",
+      "sw_l2": "通信设备"
+    },
+    {
+      "symbol": "002670",
+      "name": "国盛证券",
+      "price": 10.0,
+      "pct": -3.1,
+      "turnover_rate": 1.59,
+      "sw_l1": "非银金融",
+      "sw_l2": "证券Ⅱ"
     },
     {
       "symbol": "601899",
       "name": "紫金矿业",
-      "price": 24.37,
-      "pct": -2.13,
-      "turnover_rate": 0.01,
+      "price": 24.23,
+      "pct": -2.69,
+      "turnover_rate": 0.28,
       "sw_l1": "有色金属",
       "sw_l2": "工业金属"
     },
     {
       "symbol": "300803",
       "name": "指南针",
-      "price": 46.27,
-      "pct": -1.82,
-      "turnover_rate": 0.02,
+      "price": 45.86,
+      "pct": -2.69,
+      "turnover_rate": 0.97,
       "sw_l1": "计算机",
       "sw_l2": "软件开发"
     },
     {
-      "symbol": "000657",
-      "name": "中钨高新",
-      "price": 38.37,
-      "pct": -1.72,
-      "turnover_rate": 0.03,
-      "sw_l1": "有色金属",
-      "sw_l2": "小金属"
+      "symbol": "603122",
+      "name": "合富中国",
+      "price": 9.68,
+      "pct": -2.42,
+      "turnover_rate": 3.78,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
+    },
+    {
+      "symbol": "002384",
+      "name": "东山精密",
+      "price": 89.62,
+      "pct": 2.13,
+      "turnover_rate": 5.15,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-01 09:28:24",
+    "generated_at": "2026-12-01 10:05:08",
     "range": "2026-11-25 ~ 2026-12-01",
     "kpi": {
       "total": 16815,
@@ -273,9 +273,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-01T09:28:05.525096+08:00",
+    "sentiment_at": "2026-12-01T10:04:53.450313+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-01T09:26:35.756037+08:00",
-    "news_at": "2026-12-01 09:28:24"
+    "watchlist_at": "2026-12-01T10:01:51.727378+08:00",
+    "news_at": "2026-12-01 10:05:08"
   }
 }

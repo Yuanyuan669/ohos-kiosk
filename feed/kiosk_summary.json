@@ -1,70 +1,18 @@
 {
-  "generated_at": "2026-12-02T15:43:10+08:00",
+  "generated_at": "2026-12-02T19:43:43+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-02T15:37:48.145090+08:00",
+    "generated_at": "2026-12-02T19:38:06.784817+08:00",
     "date": "2026-12-02",
     "turnover_yi": 18350.1,
-    "sentiment_score": 45,
-    "sentiment_label": "偏冷",
+    "sentiment_score": 55,
+    "sentiment_label": "中性",
     "up_count": 139,
     "down_count": 187,
     "advance_decline_ratio": 0.74,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3667.76,
-        "pct": 0.4
-      },
-      {
-        "name": "深证成指",
-        "close": 11062.43,
-        "pct": 0.55
-      },
-      {
-        "name": "创业板指",
-        "close": 2484.3,
-        "pct": 0.62
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "IT服务",
-        "pct": 4.95,
-        "net_in_yi": 26.5
-      },
-      {
-        "name": "黑色家电",
-        "pct": 4.34,
-        "net_in_yi": 2.2
-      },
-      {
-        "name": "通信服务",
-        "pct": 4.16,
-        "net_in_yi": -3.7
-      },
-      {
-        "name": "软件开发",
-        "pct": 4.04,
-        "net_in_yi": 16.2
-      },
-      {
-        "name": "通信设备",
-        "pct": 3.43,
-        "net_in_yi": -24.8
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-12-02",
-      "shares_date": "2026-12-01",
-      "is_today": true,
-      "activity": "常态",
-      "ratio_vs_median": 1.3,
-      "tier1_turnover_yi": 63.9,
-      "confirmed_creation_yi": -2.5,
-      "stance": "净赎回",
-      "confidence": "mid"
-    }
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
   "watchlist": [
     {
@@ -160,14 +108,14 @@
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-02 15:39:26",
+    "generated_at": "2026-12-02 19:40:10",
     "range": "2026-11-26 ~ 2026-12-02",
     "kpi": {
-      "total": 18253,
-      "themed": 7632,
+      "total": 18837,
+      "themed": 7870,
       "avg_impact": 0.409,
-      "pos": 5153,
-      "neg": 3522,
+      "pos": 5299,
+      "neg": 3641,
       "alerts": 100,
       "sources": 39
     },
@@ -320,15 +268,15 @@
       }
     ],
     "warnings": [
-      "2026-11-30 英文条目 1087 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
-      "2026-12-01 英文条目 1196 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
+      "2026-11-30 英文条目 1088 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
+      "2026-12-01 英文条目 1222 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
     ]
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-02T15:37:48.145090+08:00",
-    "brief_at": "2026-12-02 15:42:15",
-    "watchlist_at": "2026-12-02T15:32:33.566628+08:00",
-    "news_at": "2026-12-02 15:39:26"
+    "sentiment_at": "2026-12-02T19:38:06.784817+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-12-02T19:33:03.536087+08:00",
+    "news_at": "2026-12-02 19:40:10"
   }
 }

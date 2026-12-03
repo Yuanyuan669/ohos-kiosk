@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03T10:47:22+08:00",
+  "generated_at": "2026-12-03T11:06:00+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-03T10:46:26.351988+08:00",
+    "generated_at": "2026-12-03T11:05:01.318964+08:00",
     "date": "2026-12-03",
-    "turnover_yi": 8754.0,
-    "sentiment_score": 65,
-    "sentiment_label": "偏热",
-    "up_count": 219,
+    "turnover_yi": 9592.5,
+    "sentiment_score": 60,
+    "sentiment_label": "中性",
+    "up_count": 216,
     "down_count": 109,
-    "advance_decline_ratio": 2.01,
+    "advance_decline_ratio": 1.98,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,36 +18,36 @@
     {
       "symbol": "002281",
       "name": "光迅科技",
-      "price": 125.62,
-      "pct": 8.41,
-      "turnover_rate": 7.53,
+      "price": 124.73,
+      "pct": 7.65,
+      "turnover_rate": 7.86,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "600156",
-      "name": "华升股份",
-      "price": 8.27,
-      "pct": -5.7,
-      "turnover_rate": 8.33,
-      "sw_l1": "纺织服饰",
-      "sw_l2": "纺织制造"
-    },
-    {
       "symbol": "002670",
       "name": "国盛证券",
-      "price": 10.96,
-      "pct": 5.38,
-      "turnover_rate": 3.18,
+      "price": 10.98,
+      "pct": 5.58,
+      "turnover_rate": 3.51,
       "sw_l1": "非银金融",
       "sw_l2": "证券Ⅱ"
     },
     {
+      "symbol": "600156",
+      "name": "华升股份",
+      "price": 8.29,
+      "pct": -5.47,
+      "turnover_rate": 9.15,
+      "sw_l1": "纺织服饰",
+      "sw_l2": "纺织制造"
+    },
+    {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 89.52,
-      "pct": -4.23,
-      "turnover_rate": 0.94,
+      "price": 89.14,
+      "pct": -4.63,
+      "turnover_rate": 1.02,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
@@ -56,59 +56,59 @@
       "name": "西藏城投",
       "price": 7.73,
       "pct": 2.52,
-      "turnover_rate": 0.76,
+      "turnover_rate": 0.82,
       "sw_l1": "房地产",
       "sw_l2": "房地产开发"
     },
     {
       "symbol": "001236",
       "name": "弘业期货",
-      "price": 6.56,
-      "pct": 2.34,
-      "turnover_rate": 0.61,
+      "price": 6.57,
+      "pct": 2.5,
+      "turnover_rate": 0.68,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     },
     {
       "symbol": "603530",
       "name": "神马电力",
-      "price": 33.96,
-      "pct": 2.07,
-      "turnover_rate": 0.35,
+      "price": 34.02,
+      "pct": 2.25,
+      "turnover_rate": 0.4,
       "sw_l1": "电力设备",
       "sw_l2": "电网设备"
     },
     {
-      "symbol": "300285",
-      "name": "国瓷材料",
-      "price": 42.84,
-      "pct": 1.95,
-      "turnover_rate": 3.62,
-      "sw_l1": "电子",
-      "sw_l2": "电子化学品Ⅱ"
-    },
-    {
       "symbol": "600490",
       "name": "鹏欣资源",
-      "price": 4.98,
-      "pct": 1.63,
-      "turnover_rate": 0.82,
+      "price": 5.0,
+      "pct": 2.04,
+      "turnover_rate": 0.91,
       "sw_l1": "有色金属",
       "sw_l2": "工业金属"
     },
     {
-      "symbol": "002384",
-      "name": "东山精密",
-      "price": 90.43,
-      "pct": 1.52,
-      "turnover_rate": 4.95,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
+      "symbol": "002948",
+      "name": "青岛银行",
+      "price": 6.8,
+      "pct": 1.95,
+      "turnover_rate": 0.51,
+      "sw_l1": "银行",
+      "sw_l2": "城商行Ⅱ"
+    },
+    {
+      "symbol": "300308",
+      "name": "中际旭创",
+      "price": 485.72,
+      "pct": -1.8,
+      "turnover_rate": 1.51,
+      "sw_l1": "通信",
+      "sw_l2": "通信设备"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-03 10:46:41",
+    "generated_at": "2026-12-03 11:05:17",
     "range": "2026-11-27 ~ 2026-12-03",
     "kpi": {
       "total": 17515,
@@ -276,9 +276,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-03T10:46:26.351988+08:00",
+    "sentiment_at": "2026-12-03T11:05:01.318964+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-03T10:42:41.323846+08:00",
-    "news_at": "2026-12-03 10:46:41"
+    "watchlist_at": "2026-12-03T11:01:53.552580+08:00",
+    "news_at": "2026-12-03 11:05:17"
   }
 }

@@ -1,70 +1,18 @@
 {
-  "generated_at": "2026-12-04T16:13:13+08:00",
+  "generated_at": "2026-12-04T19:47:59+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-04T15:37:39.735632+08:00",
+    "generated_at": "2026-12-04T19:40:32.948744+08:00",
     "date": "2026-12-04",
     "turnover_yi": 20403.1,
-    "sentiment_score": 40,
-    "sentiment_label": "偏冷",
+    "sentiment_score": 50,
+    "sentiment_label": "中性",
     "up_count": 73,
     "down_count": 260,
     "advance_decline_ratio": 0.28,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3618.69,
-        "pct": -1.24
-      },
-      {
-        "name": "深证成指",
-        "close": 10701.06,
-        "pct": -3.03
-      },
-      {
-        "name": "创业板指",
-        "close": 2354.09,
-        "pct": -4.48
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "白酒",
-        "pct": 2.23,
-        "net_in_yi": 21.5
-      },
-      {
-        "name": "银行",
-        "pct": 0.4,
-        "net_in_yi": 16.5
-      },
-      {
-        "name": "机场航运",
-        "pct": -0.26,
-        "net_in_yi": -1.0
-      },
-      {
-        "name": "保险",
-        "pct": -1.06,
-        "net_in_yi": -5.2
-      },
-      {
-        "name": "黑色家电",
-        "pct": -1.09,
-        "net_in_yi": 7.2
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-12-04",
-      "shares_date": "2026-12-03",
-      "is_today": true,
-      "activity": "放量",
-      "ratio_vs_median": 2.54,
-      "tier1_turnover_yi": 125.7,
-      "confirmed_creation_yi": 6.5,
-      "stance": "无明显动作",
-      "confidence": "mid"
-    }
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
   "watchlist": [
     {
@@ -160,14 +108,14 @@
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-04 15:39:16",
+    "generated_at": "2026-12-04 19:42:38",
     "range": "2026-11-28 ~ 2026-12-04",
     "kpi": {
-      "total": 19240,
-      "themed": 8044,
+      "total": 19842,
+      "themed": 8326,
       "avg_impact": 0.412,
-      "pos": 5163,
-      "neg": 3931,
+      "pos": 5303,
+      "neg": 4083,
       "alerts": 100,
       "sources": 39
     },
@@ -181,6 +129,18 @@
         "theme": true,
         "symbols": [
           "600109"
+        ]
+      },
+      {
+        "ts": "2026-12-04 18:18",
+        "source": "财联社",
+        "title": "上交所本周对*ST瑞茂等退市风险警示股票、全筑股份等波动幅度较大的股票进行重点监控",
+        "impact": 0.796,
+        "sentiment": -0.796,
+        "theme": true,
+        "symbols": [
+          "600180",
+          "603030"
         ]
       },
       {
@@ -203,6 +163,18 @@
         "theme": true,
         "symbols": [
           "600109"
+        ]
+      },
+      {
+        "ts": "2026-12-04 18:18",
+        "source": "东财全球资讯",
+        "title": "上交所：本周对*ST瑞茂等退市风险警示股票、全筑股份等波动幅度较大的股票重点监控",
+        "impact": 0.786,
+        "sentiment": -0.796,
+        "theme": true,
+        "symbols": [
+          "600180",
+          "603030"
         ]
       },
       {
@@ -236,28 +208,6 @@
         "theme": true,
         "symbols": [
           "000698"
-        ]
-      },
-      {
-        "ts": "2026-12-04 08:09",
-        "source": "财联社",
-        "title": "中信证券：美联储加息周期仍在上半场 配置方向仍可适度向避险资产倾斜",
-        "impact": 0.769,
-        "sentiment": -0.688,
-        "theme": true,
-        "symbols": [
-          "600030"
-        ]
-      },
-      {
-        "ts": "2026-12-03 11:28",
-        "source": "东财全球资讯",
-        "title": "生益科技：公司取得更多高端存储、智能驾驶、光模块、AI服务器及电源等国际化大客户的认证及订单突破",
-        "impact": 0.769,
-        "sentiment": 0.778,
-        "theme": true,
-        "symbols": [
-          "600183"
         ]
       }
     ],
@@ -321,15 +271,15 @@
     ],
     "warnings": [
       "2026-11-30 英文条目 1109 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
-      "2026-12-01 英文条目 1314 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
-      "2026-12-02 英文条目 1342 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
+      "2026-12-01 英文条目 1316 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
+      "2026-12-02 英文条目 1346 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
     ]
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-04T15:37:39.735632+08:00",
-    "brief_at": "2026-12-04 15:42:05",
-    "watchlist_at": "2026-12-04T15:32:32.767258+08:00",
-    "news_at": "2026-12-04 15:39:16"
+    "sentiment_at": "2026-12-04T19:40:32.948744+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-12-04T19:33:07.142215+08:00",
+    "news_at": "2026-12-04 19:42:38"
   }
 }

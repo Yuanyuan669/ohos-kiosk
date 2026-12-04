@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T14:45:53+08:00",
+  "generated_at": "2026-12-04T15:02:00+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-04T14:44:38.935607+08:00",
+    "generated_at": "2026-12-04T15:00:41.941263+08:00",
     "date": "2026-12-04",
-    "turnover_yi": 18940.9,
+    "turnover_yi": 20299.0,
     "sentiment_score": 35,
     "sentiment_label": "偏冷",
-    "up_count": 79,
-    "down_count": 253,
-    "advance_decline_ratio": 0.31,
+    "up_count": 73,
+    "down_count": 260,
+    "advance_decline_ratio": 0.28,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,97 +18,97 @@
     {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 8.88,
-      "pct": 9.63,
-      "turnover_rate": 20.2,
+      "price": 8.91,
+      "pct": 10.0,
+      "turnover_rate": 21.08,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
-      "symbol": "002384",
-      "name": "东山精密",
-      "price": 80.85,
-      "pct": -9.25,
-      "turnover_rate": 11.97,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
-    },
-    {
       "symbol": "002281",
       "name": "光迅科技",
-      "price": 112.36,
-      "pct": -9.17,
-      "turnover_rate": 10.3,
+      "price": 111.72,
+      "pct": -9.68,
+      "turnover_rate": 10.8,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
+    },
+    {
+      "symbol": "002384",
+      "name": "东山精密",
+      "price": 80.59,
+      "pct": -9.54,
+      "turnover_rate": 12.77,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
     },
     {
       "symbol": "300308",
       "name": "中际旭创",
-      "price": 442.1,
-      "pct": -8.68,
-      "turnover_rate": 4.4,
+      "price": 442.99,
+      "pct": -8.5,
+      "turnover_rate": 4.77,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "600176",
-      "name": "中国巨石",
-      "price": 28.76,
-      "pct": -7.64,
-      "turnover_rate": 4.29,
-      "sw_l1": "建筑材料",
-      "sw_l2": "玻璃玻纤"
-    },
-    {
       "symbol": "300285",
       "name": "国瓷材料",
-      "price": 39.03,
-      "pct": -7.58,
-      "turnover_rate": 8.06,
+      "price": 38.69,
+      "pct": -8.38,
+      "turnover_rate": 8.66,
       "sw_l1": "电子",
       "sw_l2": "电子化学品Ⅱ"
     },
     {
-      "symbol": "688183",
-      "name": "生益电子",
-      "price": 83.07,
-      "pct": -6.69,
-      "turnover_rate": 1.77,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
+      "symbol": "600176",
+      "name": "中国巨石",
+      "price": 28.66,
+      "pct": -7.96,
+      "turnover_rate": 4.63,
+      "sw_l1": "建筑材料",
+      "sw_l2": "玻璃玻纤"
     },
     {
       "symbol": "002647",
       "name": "仁东控股",
-      "price": 6.28,
-      "pct": -6.69,
-      "turnover_rate": 3.08,
+      "price": 6.24,
+      "pct": -7.28,
+      "turnover_rate": 3.37,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     },
     {
+      "symbol": "688183",
+      "name": "生益电子",
+      "price": 82.82,
+      "pct": -6.98,
+      "turnover_rate": 1.93,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
+    },
+    {
       "symbol": "000657",
       "name": "中钨高新",
-      "price": 36.29,
-      "pct": -6.49,
-      "turnover_rate": 4.8,
+      "price": 36.17,
+      "pct": -6.8,
+      "turnover_rate": 5.16,
       "sw_l1": "有色金属",
       "sw_l2": "小金属"
     },
     {
       "symbol": "600773",
       "name": "西藏城投",
-      "price": 7.35,
-      "pct": -4.92,
-      "turnover_rate": 1.35,
+      "price": 7.31,
+      "pct": -5.43,
+      "turnover_rate": 1.42,
       "sw_l1": "房地产",
       "sw_l2": "房地产开发"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-04 14:44:53",
+    "generated_at": "2026-12-04 15:00:57",
     "range": "2026-11-28 ~ 2026-12-04",
     "kpi": {
       "total": 18686,
@@ -275,9 +275,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-04T14:44:38.935607+08:00",
+    "sentiment_at": "2026-12-04T15:00:41.941263+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-04T14:41:33.360996+08:00",
-    "news_at": "2026-12-04 14:44:53"
+    "watchlist_at": "2026-12-04T14:58:27.138506+08:00",
+    "news_at": "2026-12-04 15:00:57"
   }
 }

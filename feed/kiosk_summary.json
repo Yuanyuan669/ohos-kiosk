@@ -1,70 +1,18 @@
 {
-  "generated_at": "2026-12-08T15:43:46+08:00",
+  "generated_at": "2026-12-08T19:44:40+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-08T15:38:34.068544+08:00",
+    "generated_at": "2026-12-08T19:38:24.426999+08:00",
     "date": "2026-12-08",
     "turnover_yi": 15687.5,
-    "sentiment_score": 65,
+    "sentiment_score": 75,
     "sentiment_label": "偏热",
     "up_count": 281,
     "down_count": 53,
     "advance_decline_ratio": 5.3,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3639.59,
-        "pct": 1.08
-      },
-      {
-        "name": "深证成指",
-        "close": 10768.18,
-        "pct": 1.59
-      },
-      {
-        "name": "创业板指",
-        "close": 2335.84,
-        "pct": 1.51
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "贵金属",
-        "pct": 6.23,
-        "net_in_yi": 27.1
-      },
-      {
-        "name": "金属新材料",
-        "pct": 6.13,
-        "net_in_yi": 4.5
-      },
-      {
-        "name": "军工电子",
-        "pct": 5.5,
-        "net_in_yi": 10.1
-      },
-      {
-        "name": "军工装备",
-        "pct": 5.49,
-        "net_in_yi": 22.1
-      },
-      {
-        "name": "电机",
-        "pct": 4.92,
-        "net_in_yi": 2.7
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-12-08",
-      "shares_date": "2026-12-07",
-      "is_today": true,
-      "activity": "常态",
-      "ratio_vs_median": 0.94,
-      "tier1_turnover_yi": 47.8,
-      "confirmed_creation_yi": 14.8,
-      "stance": "无明显动作",
-      "confidence": "mid"
-    }
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
   "watchlist": [
     {
@@ -160,14 +108,14 @@
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-08 15:40:09",
+    "generated_at": "2026-12-08 19:40:33",
     "range": "2026-12-02 ~ 2026-12-08",
     "kpi": {
-      "total": 19270,
-      "themed": 7902,
-      "avg_impact": 0.414,
-      "pos": 4682,
-      "neg": 4580,
+      "total": 19868,
+      "themed": 8129,
+      "avg_impact": 0.413,
+      "pos": 4846,
+      "neg": 4689,
       "alerts": 100,
       "sources": 39
     },
@@ -322,16 +270,16 @@
       }
     ],
     "warnings": [
-      "2026-12-02 英文条目 1382 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
-      "2026-12-03 英文条目 1351 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
-      "2026-12-04 英文条目 1192 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
+      "2026-12-02 英文条目 1383 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
+      "2026-12-03 英文条目 1352 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
+      "2026-12-04 英文条目 1195 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
     ]
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-08T15:38:34.068544+08:00",
-    "brief_at": "2026-12-08 15:42:53",
-    "watchlist_at": "2026-12-08T15:32:33.336792+08:00",
-    "news_at": "2026-12-08 15:40:09"
+    "sentiment_at": "2026-12-08T19:38:24.426999+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-12-08T19:32:16.930157+08:00",
+    "news_at": "2026-12-08 19:40:33"
   }
 }

@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T14:27:37+08:00",
+  "generated_at": "2026-12-08T14:49:29+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-08T14:26:36.517995+08:00",
+    "generated_at": "2026-12-08T14:48:27.833494+08:00",
     "date": "2026-12-08",
-    "turnover_yi": 13596.8,
+    "turnover_yi": 14761.3,
     "sentiment_score": 65,
     "sentiment_label": "偏热",
-    "up_count": 277,
-    "down_count": 53,
-    "advance_decline_ratio": 5.23,
+    "up_count": 281,
+    "down_count": 50,
+    "advance_decline_ratio": 5.62,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,97 +18,97 @@
     {
       "symbol": "600988",
       "name": "赤峰黄金",
-      "price": 40.36,
-      "pct": 7.2,
-      "turnover_rate": 3.16,
+      "price": 40.4,
+      "pct": 7.3,
+      "turnover_rate": 3.32,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
       "symbol": "000657",
       "name": "中钨高新",
-      "price": 37.18,
-      "pct": 6.29,
-      "turnover_rate": 3.98,
+      "price": 37.48,
+      "pct": 7.15,
+      "turnover_rate": 4.23,
       "sw_l1": "有色金属",
       "sw_l2": "小金属"
     },
     {
       "symbol": "601611",
       "name": "中国核建",
-      "price": 8.99,
-      "pct": 6.01,
-      "turnover_rate": 1.35,
+      "price": 9.02,
+      "pct": 6.37,
+      "turnover_rate": 1.42,
       "sw_l1": "建筑装饰",
       "sw_l2": "基础建设"
     },
     {
-      "symbol": "002155",
-      "name": "湖南黄金",
-      "price": 18.42,
-      "pct": 5.44,
-      "turnover_rate": 3.48,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
-    },
-    {
       "symbol": "600490",
       "name": "鹏欣资源",
-      "price": 5.04,
-      "pct": 5.44,
-      "turnover_rate": 2.13,
+      "price": 5.08,
+      "pct": 6.28,
+      "turnover_rate": 2.32,
       "sw_l1": "有色金属",
       "sw_l2": "工业金属"
     },
     {
+      "symbol": "002155",
+      "name": "湖南黄金",
+      "price": 18.53,
+      "pct": 6.07,
+      "turnover_rate": 3.78,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
+    },
+    {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 9.0,
-      "pct": -4.05,
-      "turnover_rate": 14.42,
+      "price": 8.88,
+      "pct": -5.33,
+      "turnover_rate": 15.11,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
       "symbol": "603122",
       "name": "合富中国",
-      "price": 9.51,
-      "pct": 3.93,
-      "turnover_rate": 3.51,
+      "price": 9.55,
+      "pct": 4.37,
+      "turnover_rate": 3.77,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
+      "symbol": "600773",
+      "name": "西藏城投",
+      "price": 7.47,
+      "pct": 3.75,
+      "turnover_rate": 1.03,
+      "sw_l1": "房地产",
+      "sw_l2": "房地产开发"
+    },
+    {
       "symbol": "002788",
       "name": "鹭燕医药",
-      "price": 8.83,
-      "pct": 3.52,
-      "turnover_rate": 2.33,
+      "price": 8.85,
+      "pct": 3.75,
+      "turnover_rate": 2.54,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
       "symbol": "002961",
       "name": "瑞达期货",
-      "price": 10.37,
-      "pct": 3.29,
-      "turnover_rate": 0.77,
+      "price": 10.41,
+      "pct": 3.69,
+      "turnover_rate": 0.85,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
-    },
-    {
-      "symbol": "600773",
-      "name": "西藏城投",
-      "price": 7.42,
-      "pct": 3.06,
-      "turnover_rate": 0.94,
-      "sw_l1": "房地产",
-      "sw_l2": "房地产开发"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-08 14:26:52",
+    "generated_at": "2026-12-08 14:48:44",
     "range": "2026-12-02 ~ 2026-12-08",
     "kpi": {
       "total": 18707,
@@ -277,9 +277,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-08T14:26:36.517995+08:00",
+    "sentiment_at": "2026-12-08T14:48:27.833494+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-08T14:21:37.438357+08:00",
-    "news_at": "2026-12-08 14:26:52"
+    "watchlist_at": "2026-12-08T14:42:44.983551+08:00",
+    "news_at": "2026-12-08 14:48:44"
   }
 }

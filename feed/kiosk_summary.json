@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T13:27:31+08:00",
+  "generated_at": "2026-12-08T13:47:46+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-08T13:26:30.332697+08:00",
+    "generated_at": "2026-12-08T13:46:44.934453+08:00",
     "date": "2026-12-08",
-    "turnover_yi": 11519.2,
+    "turnover_yi": 12334.7,
     "sentiment_score": 65,
     "sentiment_label": "偏热",
-    "up_count": 269,
-    "down_count": 60,
-    "advance_decline_ratio": 4.48,
+    "up_count": 275,
+    "down_count": 57,
+    "advance_decline_ratio": 4.82,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,97 +18,97 @@
     {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 8.68,
-      "pct": -7.46,
-      "turnover_rate": 11.65,
+      "price": 8.62,
+      "pct": -8.1,
+      "turnover_rate": 12.22,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
-      "symbol": "600988",
-      "name": "赤峰黄金",
-      "price": 39.92,
-      "pct": 6.03,
-      "turnover_rate": 2.82,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
-    },
-    {
       "symbol": "000657",
       "name": "中钨高新",
-      "price": 37.08,
-      "pct": 6.0,
-      "turnover_rate": 3.39,
+      "price": 37.13,
+      "pct": 6.15,
+      "turnover_rate": 3.61,
       "sw_l1": "有色金属",
       "sw_l2": "小金属"
     },
     {
-      "symbol": "601611",
-      "name": "中国核建",
-      "price": 8.94,
-      "pct": 5.42,
-      "turnover_rate": 1.19,
-      "sw_l1": "建筑装饰",
-      "sw_l2": "基础建设"
-    },
-    {
-      "symbol": "600490",
-      "name": "鹏欣资源",
-      "price": 5.01,
-      "pct": 4.81,
-      "turnover_rate": 1.9,
-      "sw_l1": "有色金属",
-      "sw_l2": "工业金属"
-    },
-    {
-      "symbol": "002155",
-      "name": "湖南黄金",
-      "price": 18.3,
-      "pct": 4.75,
-      "turnover_rate": 3.1,
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 39.96,
+      "pct": 6.14,
+      "turnover_rate": 2.94,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
-      "symbol": "002670",
-      "name": "国盛证券",
-      "price": 9.99,
-      "pct": 3.52,
-      "turnover_rate": 2.45,
-      "sw_l1": "非银金融",
-      "sw_l2": "证券Ⅱ"
+      "symbol": "601611",
+      "name": "中国核建",
+      "price": 8.93,
+      "pct": 5.31,
+      "turnover_rate": 1.24,
+      "sw_l1": "建筑装饰",
+      "sw_l2": "基础建设"
+    },
+    {
+      "symbol": "002155",
+      "name": "湖南黄金",
+      "price": 18.37,
+      "pct": 5.15,
+      "turnover_rate": 3.22,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
+    },
+    {
+      "symbol": "600490",
+      "name": "鹏欣资源",
+      "price": 5.02,
+      "pct": 5.02,
+      "turnover_rate": 1.97,
+      "sw_l1": "有色金属",
+      "sw_l2": "工业金属"
     },
     {
       "symbol": "603122",
       "name": "合富中国",
-      "price": 9.46,
-      "pct": 3.39,
-      "turnover_rate": 2.8,
+      "price": 9.52,
+      "pct": 4.04,
+      "turnover_rate": 3.06,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
+      "symbol": "002670",
+      "name": "国盛证券",
+      "price": 10.0,
+      "pct": 3.63,
+      "turnover_rate": 2.55,
+      "sw_l1": "非银金融",
+      "sw_l2": "证券Ⅱ"
+    },
+    {
       "symbol": "300803",
       "name": "指南针",
-      "price": 44.17,
-      "pct": 3.2,
-      "turnover_rate": 1.79,
+      "price": 44.27,
+      "pct": 3.43,
+      "turnover_rate": 1.93,
       "sw_l1": "计算机",
       "sw_l2": "软件开发"
     },
     {
       "symbol": "002788",
       "name": "鹭燕医药",
-      "price": 8.8,
-      "pct": 3.17,
-      "turnover_rate": 1.85,
+      "price": 8.82,
+      "pct": 3.4,
+      "turnover_rate": 2.0,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-08 13:26:46",
+    "generated_at": "2026-12-08 13:47:00",
     "range": "2026-12-02 ~ 2026-12-08",
     "kpi": {
       "total": 18707,
@@ -277,9 +277,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-08T13:26:30.332697+08:00",
+    "sentiment_at": "2026-12-08T13:46:44.934453+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-08T13:21:38.572883+08:00",
-    "news_at": "2026-12-08 13:26:46"
+    "watchlist_at": "2026-12-08T13:41:35.932983+08:00",
+    "news_at": "2026-12-08 13:47:00"
   }
 }

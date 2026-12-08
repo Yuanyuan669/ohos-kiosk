@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T10:25:46+08:00",
+  "generated_at": "2026-12-08T10:46:27+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-08T10:24:53.664560+08:00",
+    "generated_at": "2026-12-08T10:45:26.527811+08:00",
     "date": "2026-12-08",
-    "turnover_yi": 6332.3,
-    "sentiment_score": 60,
-    "sentiment_label": "中性",
-    "up_count": 210,
-    "down_count": 117,
-    "advance_decline_ratio": 1.79,
+    "turnover_yi": 7282.7,
+    "sentiment_score": 65,
+    "sentiment_label": "偏热",
+    "up_count": 234,
+    "down_count": 89,
+    "advance_decline_ratio": 2.63,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,97 +18,97 @@
     {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 8.76,
-      "pct": -6.61,
-      "turnover_rate": 8.67,
+      "price": 8.65,
+      "pct": -7.78,
+      "turnover_rate": 9.34,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
+    },
+    {
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 40.54,
+      "pct": 7.68,
+      "turnover_rate": 2.16,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
     },
     {
       "symbol": "601611",
       "name": "中国核建",
       "price": 9.04,
       "pct": 6.6,
-      "turnover_rate": 0.67,
+      "turnover_rate": 0.99,
       "sw_l1": "建筑装饰",
       "sw_l2": "基础建设"
     },
     {
-      "symbol": "600988",
-      "name": "赤峰黄金",
-      "price": 40.0,
-      "pct": 6.24,
-      "turnover_rate": 1.79,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
-    },
-    {
       "symbol": "002155",
       "name": "湖南黄金",
-      "price": 18.21,
-      "pct": 4.24,
-      "turnover_rate": 1.91,
+      "price": 18.41,
+      "pct": 5.38,
+      "turnover_rate": 2.28,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
       "symbol": "600490",
       "name": "鹏欣资源",
-      "price": 4.95,
-      "pct": 3.56,
-      "turnover_rate": 1.07,
+      "price": 5.01,
+      "pct": 4.81,
+      "turnover_rate": 1.24,
       "sw_l1": "有色金属",
       "sw_l2": "工业金属"
     },
     {
       "symbol": "000657",
       "name": "中钨高新",
-      "price": 36.05,
-      "pct": 3.06,
-      "turnover_rate": 1.45,
+      "price": 36.4,
+      "pct": 4.06,
+      "turnover_rate": 1.96,
       "sw_l1": "有色金属",
       "sw_l2": "小金属"
     },
     {
       "symbol": "300803",
       "name": "指南针",
-      "price": 43.72,
-      "pct": 2.15,
-      "turnover_rate": 0.89,
+      "price": 44.11,
+      "pct": 3.06,
+      "turnover_rate": 1.17,
       "sw_l1": "计算机",
       "sw_l2": "软件开发"
     },
     {
-      "symbol": "688183",
-      "name": "生益电子",
-      "price": 75.76,
-      "pct": -1.58,
-      "turnover_rate": 0.72,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
-    },
-    {
       "symbol": "601899",
       "name": "紫金矿业",
-      "price": 24.73,
-      "pct": 1.56,
-      "turnover_rate": 0.53,
+      "price": 24.97,
+      "pct": 2.55,
+      "turnover_rate": 0.64,
       "sw_l1": "有色金属",
       "sw_l2": "工业金属"
     },
     {
-      "symbol": "002966",
-      "name": "苏州银行",
-      "price": 9.76,
-      "pct": 1.56,
-      "turnover_rate": 0.48,
-      "sw_l1": "银行",
-      "sw_l2": "城商行Ⅱ"
+      "symbol": "002788",
+      "name": "鹭燕医药",
+      "price": 8.73,
+      "pct": 2.34,
+      "turnover_rate": 1.05,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
+    },
+    {
+      "symbol": "002670",
+      "name": "国盛证券",
+      "price": 9.87,
+      "pct": 2.28,
+      "turnover_rate": 1.72,
+      "sw_l1": "非银金融",
+      "sw_l2": "证券Ⅱ"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-08 10:25:06",
+    "generated_at": "2026-12-08 10:45:42",
     "range": "2026-12-02 ~ 2026-12-08",
     "kpi": {
       "total": 18134,
@@ -277,9 +277,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-08T10:24:53.664560+08:00",
+    "sentiment_at": "2026-12-08T10:45:26.527811+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-08T10:21:33.785356+08:00",
-    "news_at": "2026-12-08 10:25:06"
+    "watchlist_at": "2026-12-08T10:41:33.947685+08:00",
+    "news_at": "2026-12-08 10:45:42"
   }
 }

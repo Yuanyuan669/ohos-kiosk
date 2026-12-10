@@ -1,70 +1,18 @@
 {
-  "generated_at": "2026-12-10T15:43:52+08:00",
+  "generated_at": "2026-12-10T19:44:19+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-10T15:38:33.749532+08:00",
+    "generated_at": "2026-12-10T19:38:27.059208+08:00",
     "date": "2026-12-10",
     "turnover_yi": 16787.8,
-    "sentiment_score": 65,
+    "sentiment_score": 75,
     "sentiment_label": "偏热",
     "up_count": 253,
     "down_count": 75,
     "advance_decline_ratio": 3.37,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3652.71,
-        "pct": 0.49
-      },
-      {
-        "name": "深证成指",
-        "close": 10795.1,
-        "pct": 1.2
-      },
-      {
-        "name": "创业板指",
-        "close": 2339.31,
-        "pct": 1.52
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "旅游及酒店",
-        "pct": 5.89,
-        "net_in_yi": 5.8
-      },
-      {
-        "name": "白酒",
-        "pct": 4.07,
-        "net_in_yi": 7.5
-      },
-      {
-        "name": "饮料制造",
-        "pct": 3.98,
-        "net_in_yi": 5.8
-      },
-      {
-        "name": "食品加工制造",
-        "pct": 3.78,
-        "net_in_yi": 5.6
-      },
-      {
-        "name": "美容护理",
-        "pct": 3.37,
-        "net_in_yi": 4.5
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-12-10",
-      "shares_date": "2026-12-09",
-      "is_today": true,
-      "activity": "常态",
-      "ratio_vs_median": 0.7,
-      "tier1_turnover_yi": 35.2,
-      "confirmed_creation_yi": -5.6,
-      "stance": "净赎回",
-      "confidence": "mid"
-    }
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
   "watchlist": [
     {
@@ -160,14 +108,14 @@
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-10 15:40:15",
+    "generated_at": "2026-12-10 19:40:40",
     "range": "2026-12-04 ~ 2026-12-10",
     "kpi": {
-      "total": 18953,
-      "themed": 7846,
-      "avg_impact": 0.416,
-      "pos": 4493,
-      "neg": 4660,
+      "total": 19567,
+      "themed": 8080,
+      "avg_impact": 0.415,
+      "pos": 4661,
+      "neg": 4777,
       "alerts": 100,
       "sources": 38
     },
@@ -323,16 +271,16 @@
       }
     ],
     "warnings": [
-      "2026-12-04 英文条目 1205 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
-      "2026-12-08 英文条目 1269 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
-      "2026-12-09 英文条目 1200 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
+      "2026-12-04 英文条目 1206 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
+      "2026-12-08 英文条目 1271 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
+      "2026-12-09 英文条目 1221 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
     ]
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-10T15:38:33.749532+08:00",
-    "brief_at": "2026-12-10 15:43:00",
-    "watchlist_at": "2026-12-10T15:32:45.082847+08:00",
-    "news_at": "2026-12-10 15:40:15"
+    "sentiment_at": "2026-12-10T19:38:27.059208+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-12-10T19:32:00.356241+08:00",
+    "news_at": "2026-12-10 19:40:40"
   }
 }

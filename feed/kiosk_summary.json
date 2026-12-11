@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11T12:44:48+08:00",
+  "generated_at": "2026-12-11T13:06:57+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-11T12:43:17.006783+08:00",
+    "generated_at": "2026-12-11T13:05:26.201132+08:00",
     "date": "2026-12-11",
-    "turnover_yi": 9824.2,
+    "turnover_yi": 10245.9,
     "sentiment_score": 40,
     "sentiment_label": "偏冷",
-    "up_count": 110,
-    "down_count": 212,
-    "advance_decline_ratio": 0.52,
+    "up_count": 119,
+    "down_count": 208,
+    "advance_decline_ratio": 0.57,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,97 +18,97 @@
     {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 7.5,
-      "pct": -7.41,
-      "turnover_rate": 6.36,
+      "price": 7.59,
+      "pct": -6.3,
+      "turnover_rate": 6.45,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
       "symbol": "002155",
       "name": "湖南黄金",
-      "price": 17.34,
-      "pct": -5.5,
-      "turnover_rate": 1.6,
+      "price": 17.36,
+      "pct": -5.4,
+      "turnover_rate": 1.63,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
-    },
-    {
-      "symbol": "002384",
-      "name": "东山精密",
-      "price": 70.67,
-      "pct": -5.05,
-      "turnover_rate": 3.83,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
     },
     {
       "symbol": "002281",
       "name": "光迅科技",
-      "price": 101.7,
-      "pct": -5.04,
-      "turnover_rate": 3.2,
+      "price": 101.73,
+      "pct": -5.01,
+      "turnover_rate": 3.28,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
+      "symbol": "002384",
+      "name": "东山精密",
+      "price": 70.74,
+      "pct": -4.96,
+      "turnover_rate": 3.94,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
+    },
+    {
       "symbol": "300285",
       "name": "国瓷材料",
-      "price": 37.49,
-      "pct": -4.75,
-      "turnover_rate": 3.5,
+      "price": 37.5,
+      "pct": -4.73,
+      "turnover_rate": 3.58,
       "sw_l1": "电子",
       "sw_l2": "电子化学品Ⅱ"
     },
     {
-      "symbol": "600988",
-      "name": "赤峰黄金",
-      "price": 39.36,
-      "pct": -4.7,
-      "turnover_rate": 2.29,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
+      "symbol": "002606",
+      "name": "大连电瓷",
+      "price": 12.51,
+      "pct": 4.42,
+      "turnover_rate": 4.42,
+      "sw_l1": "电力设备",
+      "sw_l2": "电网设备"
     },
     {
       "symbol": "000657",
       "name": "中钨高新",
-      "price": 35.43,
-      "pct": -4.6,
-      "turnover_rate": 1.69,
+      "price": 35.53,
+      "pct": -4.33,
+      "turnover_rate": 1.74,
       "sw_l1": "有色金属",
       "sw_l2": "小金属"
     },
     {
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 39.61,
+      "pct": -4.09,
+      "turnover_rate": 2.33,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
+    },
+    {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 72.99,
-      "pct": -3.81,
-      "turnover_rate": 1.04,
+      "price": 73.0,
+      "pct": -3.8,
+      "turnover_rate": 1.07,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
       "symbol": "600490",
       "name": "鹏欣资源",
-      "price": 4.83,
-      "pct": -3.59,
-      "turnover_rate": 1.03,
+      "price": 4.87,
+      "pct": -2.79,
+      "turnover_rate": 1.11,
       "sw_l1": "有色金属",
       "sw_l2": "工业金属"
-    },
-    {
-      "symbol": "002606",
-      "name": "大连电瓷",
-      "price": 12.39,
-      "pct": 3.42,
-      "turnover_rate": 4.2,
-      "sw_l1": "电力设备",
-      "sw_l2": "电网设备"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-11 12:43:33",
+    "generated_at": "2026-12-11 13:05:42",
     "range": "2026-12-05 ~ 2026-12-11",
     "kpi": {
       "total": 18371,
@@ -276,9 +276,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-11T12:43:17.006783+08:00",
+    "sentiment_at": "2026-12-11T13:05:26.201132+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-11T12:41:35.390808+08:00",
-    "news_at": "2026-12-11 12:43:33"
+    "watchlist_at": "2026-12-11T13:01:52.205552+08:00",
+    "news_at": "2026-12-11 13:05:42"
   }
 }

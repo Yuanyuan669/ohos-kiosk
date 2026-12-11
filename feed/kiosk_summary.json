@@ -1,114 +1,114 @@
 {
-  "generated_at": "2026-12-11T10:26:48+08:00",
+  "generated_at": "2026-12-11T10:45:50+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-11T10:25:19.894226+08:00",
+    "generated_at": "2026-12-11T10:44:25.665690+08:00",
     "date": "2026-12-11",
-    "turnover_yi": 6762.5,
+    "turnover_yi": 7861.4,
     "sentiment_score": 35,
     "sentiment_label": "偏冷",
-    "up_count": 100,
-    "down_count": 229,
-    "advance_decline_ratio": 0.44,
+    "up_count": 89,
+    "down_count": 236,
+    "advance_decline_ratio": 0.38,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
   },
   "watchlist": [
     {
-      "symbol": "002384",
-      "name": "东山精密",
-      "price": 70.27,
-      "pct": -5.59,
-      "turnover_rate": 2.74,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
-    },
-    {
-      "symbol": "300308",
-      "name": "中际旭创",
-      "price": 390.91,
-      "pct": -5.47,
-      "turnover_rate": 1.37,
-      "sw_l1": "通信",
-      "sw_l2": "通信设备"
-    },
-    {
       "symbol": "300285",
       "name": "国瓷材料",
-      "price": 37.26,
-      "pct": -5.34,
-      "turnover_rate": 2.31,
+      "price": 37.38,
+      "pct": -5.03,
+      "turnover_rate": 2.62,
       "sw_l1": "电子",
       "sw_l2": "电子化学品Ⅱ"
     },
     {
-      "symbol": "688183",
-      "name": "生益电子",
-      "price": 71.94,
-      "pct": -5.19,
-      "turnover_rate": 0.68,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
-    },
-    {
       "symbol": "002155",
       "name": "湖南黄金",
-      "price": 17.46,
-      "pct": -4.85,
-      "turnover_rate": 1.18,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
-    },
-    {
-      "symbol": "000657",
-      "name": "中钨高新",
-      "price": 35.43,
-      "pct": -4.6,
-      "turnover_rate": 1.2,
-      "sw_l1": "有色金属",
-      "sw_l2": "小金属"
-    },
-    {
-      "symbol": "002281",
-      "name": "光迅科技",
-      "price": 102.5,
-      "pct": -4.3,
-      "turnover_rate": 2.26,
-      "sw_l1": "通信",
-      "sw_l2": "通信设备"
-    },
-    {
-      "symbol": "600988",
-      "name": "赤峰黄金",
-      "price": 39.76,
-      "pct": -3.73,
-      "turnover_rate": 1.62,
+      "price": 17.44,
+      "pct": -4.96,
+      "turnover_rate": 1.27,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 7.8,
-      "pct": -3.7,
-      "turnover_rate": 3.45,
+      "price": 7.7,
+      "pct": -4.94,
+      "turnover_rate": 4.29,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
-      "symbol": "002606",
-      "name": "大连电瓷",
-      "price": 12.42,
-      "pct": 3.67,
-      "turnover_rate": 3.47,
-      "sw_l1": "电力设备",
-      "sw_l2": "电网设备"
+      "symbol": "002384",
+      "name": "东山精密",
+      "price": 70.99,
+      "pct": -4.62,
+      "turnover_rate": 3.1,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
+    },
+    {
+      "symbol": "000657",
+      "name": "中钨高新",
+      "price": 35.43,
+      "pct": -4.6,
+      "turnover_rate": 1.4,
+      "sw_l1": "有色金属",
+      "sw_l2": "小金属"
+    },
+    {
+      "symbol": "688183",
+      "name": "生益电子",
+      "price": 72.76,
+      "pct": -4.11,
+      "turnover_rate": 0.79,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
+    },
+    {
+      "symbol": "002281",
+      "name": "光迅科技",
+      "price": 102.82,
+      "pct": -4.0,
+      "turnover_rate": 2.52,
+      "sw_l1": "通信",
+      "sw_l2": "通信设备"
+    },
+    {
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 39.8,
+      "pct": -3.63,
+      "turnover_rate": 1.89,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
+    },
+    {
+      "symbol": "600490",
+      "name": "鹏欣资源",
+      "price": 4.84,
+      "pct": -3.39,
+      "turnover_rate": 0.85,
+      "sw_l1": "有色金属",
+      "sw_l2": "工业金属"
+    },
+    {
+      "symbol": "300308",
+      "name": "中际旭创",
+      "price": 399.8,
+      "pct": -3.32,
+      "turnover_rate": 1.73,
+      "sw_l1": "通信",
+      "sw_l2": "通信设备"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-11 10:25:36",
+    "generated_at": "2026-12-11 10:44:41",
     "range": "2026-12-05 ~ 2026-12-11",
     "kpi": {
       "total": 17839,
@@ -276,9 +276,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-11T10:25:19.894226+08:00",
+    "sentiment_at": "2026-12-11T10:44:25.665690+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-11T10:21:38.956457+08:00",
-    "news_at": "2026-12-11 10:25:36"
+    "watchlist_at": "2026-12-11T10:41:33.111531+08:00",
+    "news_at": "2026-12-11 10:44:41"
   }
 }

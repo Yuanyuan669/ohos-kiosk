@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11T11:26:13+08:00",
+  "generated_at": "2026-12-11T11:35:05+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-11T11:24:51.361163+08:00",
+    "generated_at": "2026-12-11T11:33:27.763473+08:00",
     "date": "2026-12-11",
-    "turnover_yi": 9645.6,
-    "sentiment_score": 35,
+    "turnover_yi": 9824.2,
+    "sentiment_score": 40,
     "sentiment_label": "偏冷",
-    "up_count": 106,
-    "down_count": 221,
-    "advance_decline_ratio": 0.48,
+    "up_count": 110,
+    "down_count": 212,
+    "advance_decline_ratio": 0.52,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,72 +18,72 @@
     {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 7.51,
-      "pct": -7.28,
-      "turnover_rate": 6.28,
+      "price": 7.5,
+      "pct": -7.41,
+      "turnover_rate": 6.36,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
       "symbol": "002155",
       "name": "湖南黄金",
-      "price": 17.37,
-      "pct": -5.34,
-      "turnover_rate": 1.54,
+      "price": 17.34,
+      "pct": -5.5,
+      "turnover_rate": 1.6,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
       "symbol": "002384",
       "name": "东山精密",
-      "price": 70.6,
-      "pct": -5.15,
-      "turnover_rate": 3.73,
+      "price": 70.67,
+      "pct": -5.05,
+      "turnover_rate": 3.83,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
-      "symbol": "300285",
-      "name": "国瓷材料",
-      "price": 37.4,
-      "pct": -4.98,
-      "turnover_rate": 3.38,
-      "sw_l1": "电子",
-      "sw_l2": "电子化学品Ⅱ"
-    },
-    {
-      "symbol": "000657",
-      "name": "中钨高新",
-      "price": 35.42,
-      "pct": -4.63,
-      "turnover_rate": 1.66,
-      "sw_l1": "有色金属",
-      "sw_l2": "小金属"
-    },
-    {
-      "symbol": "600988",
-      "name": "赤峰黄金",
-      "price": 39.4,
-      "pct": -4.6,
-      "turnover_rate": 2.23,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
-    },
-    {
       "symbol": "002281",
       "name": "光迅科技",
-      "price": 102.25,
-      "pct": -4.53,
-      "turnover_rate": 3.12,
+      "price": 101.7,
+      "pct": -5.04,
+      "turnover_rate": 3.2,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
+      "symbol": "300285",
+      "name": "国瓷材料",
+      "price": 37.49,
+      "pct": -4.75,
+      "turnover_rate": 3.5,
+      "sw_l1": "电子",
+      "sw_l2": "电子化学品Ⅱ"
+    },
+    {
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 39.36,
+      "pct": -4.7,
+      "turnover_rate": 2.29,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
+    },
+    {
+      "symbol": "000657",
+      "name": "中钨高新",
+      "price": 35.43,
+      "pct": -4.6,
+      "turnover_rate": 1.69,
+      "sw_l1": "有色金属",
+      "sw_l2": "小金属"
+    },
+    {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 73.1,
-      "pct": -3.66,
-      "turnover_rate": 0.99,
+      "price": 72.99,
+      "pct": -3.81,
+      "turnover_rate": 1.04,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
@@ -92,23 +92,23 @@
       "name": "鹏欣资源",
       "price": 4.83,
       "pct": -3.59,
-      "turnover_rate": 1.01,
+      "turnover_rate": 1.03,
       "sw_l1": "有色金属",
       "sw_l2": "工业金属"
     },
     {
-      "symbol": "601899",
-      "name": "紫金矿业",
-      "price": 24.28,
-      "pct": -3.5,
-      "turnover_rate": 0.56,
-      "sw_l1": "有色金属",
-      "sw_l2": "工业金属"
+      "symbol": "002606",
+      "name": "大连电瓷",
+      "price": 12.39,
+      "pct": 3.42,
+      "turnover_rate": 4.2,
+      "sw_l1": "电力设备",
+      "sw_l2": "电网设备"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-11 11:25:06",
+    "generated_at": "2026-12-11 11:33:43",
     "range": "2026-12-05 ~ 2026-12-11",
     "kpi": {
       "total": 17839,
@@ -276,9 +276,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-11T11:24:51.361163+08:00",
+    "sentiment_at": "2026-12-11T11:33:27.763473+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-11T11:21:40.459254+08:00",
-    "news_at": "2026-12-11 11:25:06"
+    "watchlist_at": "2026-12-11T11:31:40.701778+08:00",
+    "news_at": "2026-12-11 11:33:43"
   }
 }

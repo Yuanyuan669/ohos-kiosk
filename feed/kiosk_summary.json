@@ -1,70 +1,18 @@
 {
-  "generated_at": "2026-12-14T15:44:07+08:00",
+  "generated_at": "2026-12-14T19:44:31+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-14T15:38:28.449186+08:00",
+    "generated_at": "2026-12-14T19:37:58.391716+08:00",
     "date": "2026-12-14",
     "turnover_yi": 14991.4,
-    "sentiment_score": 65,
+    "sentiment_score": 75,
     "sentiment_label": "偏热",
     "up_count": 241,
     "down_count": 91,
     "advance_decline_ratio": 2.65,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3632.59,
-        "pct": 0.1
-      },
-      {
-        "name": "深证成指",
-        "close": 10748.88,
-        "pct": 0.6
-      },
-      {
-        "name": "创业板指",
-        "close": 2322.64,
-        "pct": 0.25
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "汽车整车",
-        "pct": 2.95,
-        "net_in_yi": 12.5
-      },
-      {
-        "name": "电网设备",
-        "pct": 2.62,
-        "net_in_yi": 8.3
-      },
-      {
-        "name": "电力",
-        "pct": 2.5,
-        "net_in_yi": 15.6
-      },
-      {
-        "name": "中药",
-        "pct": 2.09,
-        "net_in_yi": 7.6
-      },
-      {
-        "name": "机场航运",
-        "pct": 1.95,
-        "net_in_yi": -1.0
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-12-14",
-      "shares_date": "2026-12-11",
-      "is_today": true,
-      "activity": "缩量",
-      "ratio_vs_median": 0.58,
-      "tier1_turnover_yi": 29.4,
-      "confirmed_creation_yi": 1.6,
-      "stance": "无明显动作",
-      "confidence": "mid"
-    }
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
   "watchlist": [
     {
@@ -160,7 +108,7 @@
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-14 15:40:22",
+    "generated_at": "2026-12-14 19:40:37",
     "range": "2026-12-08 ~ 2026-12-13",
     "kpi": {
       "total": 17022,
@@ -332,9 +280,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-14T15:38:28.449186+08:00",
-    "brief_at": "2026-12-14 15:43:10",
-    "watchlist_at": "2026-12-14T15:32:30.975159+08:00",
-    "news_at": "2026-12-14 15:40:22"
+    "sentiment_at": "2026-12-14T19:37:58.391716+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-12-14T19:31:55.434424+08:00",
+    "news_at": "2026-12-14 19:40:37"
   }
 }

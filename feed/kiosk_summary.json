@@ -1,175 +1,123 @@
 {
-  "generated_at": "2026-12-11T16:14:14+08:00",
+  "generated_at": "2026-12-14T09:30:15+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-11T15:38:24.985036+08:00",
-    "date": "2026-12-11",
-    "turnover_yi": 17248.4,
-    "sentiment_score": 50,
+    "generated_at": "2026-12-14T09:29:11.094536+08:00",
+    "date": "2026-12-14",
+    "turnover_yi": 153.3,
+    "sentiment_score": 60,
     "sentiment_label": "中性",
-    "up_count": 163,
-    "down_count": 160,
-    "advance_decline_ratio": 1.02,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3629.1,
-        "pct": -0.65
-      },
-      {
-        "name": "深证成指",
-        "close": 10684.36,
-        "pct": -1.03
-      },
-      {
-        "name": "创业板指",
-        "close": 2316.96,
-        "pct": -0.96
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "小家电",
-        "pct": 4.0,
-        "net_in_yi": -3.1
-      },
-      {
-        "name": "教育",
-        "pct": 3.69,
-        "net_in_yi": -0.1
-      },
-      {
-        "name": "厨卫电器",
-        "pct": 3.44,
-        "net_in_yi": 0.5
-      },
-      {
-        "name": "旅游及酒店",
-        "pct": 2.76,
-        "net_in_yi": -6.4
-      },
-      {
-        "name": "造纸",
-        "pct": 2.21,
-        "net_in_yi": 1.4
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-12-11",
-      "shares_date": "2026-12-10",
-      "is_today": true,
-      "activity": "常态",
-      "ratio_vs_median": 0.82,
-      "tier1_turnover_yi": 41.6,
-      "confirmed_creation_yi": 7.5,
-      "stance": "无明显动作",
-      "confidence": "mid"
-    }
+    "up_count": 182,
+    "down_count": 120,
+    "advance_decline_ratio": 1.52,
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
   "watchlist": [
     {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 7.6,
-      "pct": -6.17,
-      "turnover_rate": 9.07,
+      "price": 6.84,
+      "pct": -10.0,
+      "turnover_rate": 0.23,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
       "symbol": "600988",
       "name": "赤峰黄金",
-      "price": 39.0,
-      "pct": -5.57,
-      "turnover_rate": 3.89,
+      "price": 40.45,
+      "pct": 3.72,
+      "turnover_rate": 0.03,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
       "symbol": "002281",
       "name": "光迅科技",
-      "price": 101.6,
-      "pct": -5.14,
-      "turnover_rate": 5.97,
+      "price": 105.0,
+      "pct": 3.35,
+      "turnover_rate": 0.05,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "002606",
-      "name": "大连电瓷",
-      "price": 12.51,
-      "pct": 4.42,
-      "turnover_rate": 7.17,
-      "sw_l1": "电力设备",
-      "sw_l2": "电网设备"
-    },
-    {
-      "symbol": "002155",
-      "name": "湖南黄金",
-      "price": 17.56,
-      "pct": -4.31,
-      "turnover_rate": 2.5,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
+      "symbol": "688183",
+      "name": "生益电子",
+      "price": 75.2,
+      "pct": 1.79,
+      "turnover_rate": 0.01,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
     },
     {
       "symbol": "300285",
       "name": "国瓷材料",
-      "price": 37.86,
-      "pct": -3.81,
-      "turnover_rate": 6.5,
+      "price": 38.5,
+      "pct": 1.69,
+      "turnover_rate": 0.03,
       "sw_l1": "电子",
       "sw_l2": "电子化学品Ⅱ"
     },
     {
       "symbol": "600938",
       "name": "中国海油",
-      "price": 28.82,
-      "pct": -3.68,
-      "turnover_rate": 3.07,
+      "price": 28.35,
+      "pct": -1.63,
+      "turnover_rate": 0.04,
       "sw_l1": "",
       "sw_l2": ""
     },
     {
-      "symbol": "000657",
-      "name": "中钨高新",
-      "price": 36.07,
-      "pct": -2.88,
-      "turnover_rate": 2.71,
-      "sw_l1": "有色金属",
-      "sw_l2": "小金属"
+      "symbol": "603122",
+      "name": "合富中国",
+      "price": 11.06,
+      "pct": 1.47,
+      "turnover_rate": 0.16,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
     },
     {
-      "symbol": "300033",
-      "name": "同花顺",
-      "price": 196.88,
-      "pct": -2.69,
-      "turnover_rate": 2.33,
+      "symbol": "600176",
+      "name": "中国巨石",
+      "price": 29.19,
+      "pct": 1.04,
+      "turnover_rate": 0.01,
+      "sw_l1": "建筑材料",
+      "sw_l2": "玻璃玻纤"
+    },
+    {
+      "symbol": "300888",
+      "name": "稳健医疗",
+      "price": 28.61,
+      "pct": -0.93,
+      "turnover_rate": 0.0,
+      "sw_l1": "美容护理",
+      "sw_l2": "个护用品"
+    },
+    {
+      "symbol": "300803",
+      "name": "指南针",
+      "price": 44.45,
+      "pct": 0.91,
+      "turnover_rate": 0.01,
       "sw_l1": "计算机",
       "sw_l2": "软件开发"
-    },
-    {
-      "symbol": "688183",
-      "name": "生益电子",
-      "price": 73.88,
-      "pct": -2.64,
-      "turnover_rate": 1.99,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-11 15:40:08",
-    "range": "2026-12-05 ~ 2026-12-11",
+    "generated_at": "2026-12-14 09:29:29",
+    "range": "2026-12-08 ~ 2026-12-11",
     "kpi": {
-      "total": 18925,
-      "themed": 7722,
-      "avg_impact": 0.414,
-      "pos": 4489,
-      "neg": 4618,
+      "total": 12949,
+      "themed": 5504,
+      "avg_impact": 0.419,
+      "pos": 3237,
+      "neg": 3131,
       "alerts": 100,
-      "sources": 38
+      "sources": 37
     },
     "top": [
       {
@@ -184,17 +132,6 @@
         ]
       },
       {
-        "ts": "2026-12-07 08:03",
-        "source": "东财全球资讯",
-        "title": "中国光大控股：附属公司延长光大嘉宝15亿元贷款到期日至2028年底",
-        "impact": 0.777,
-        "sentiment": -0.909,
-        "theme": true,
-        "symbols": [
-          "600622"
-        ]
-      },
-      {
         "ts": "2026-12-10 08:19",
         "source": "财联社",
         "title": "中信证券：美联储12月如期加息25bps 当前加息定价已较充分",
@@ -206,17 +143,6 @@
         ]
       },
       {
-        "ts": "2026-12-07 11:01",
-        "source": "财联社",
-        "title": "算力芯片概念局部回暖 沐曦股份涨超12%",
-        "impact": 0.77,
-        "sentiment": 0.789,
-        "theme": true,
-        "symbols": [
-          "688802"
-        ]
-      },
-      {
         "ts": "2026-12-08 08:18",
         "source": "东财全球资讯",
         "title": "中信证券：AI密码学进展引发安全担忧 关注前沿模型监管收紧风险",
@@ -225,17 +151,6 @@
         "theme": true,
         "symbols": [
           "600030"
-        ]
-      },
-      {
-        "ts": "2026-12-07 18:22",
-        "source": "财联社",
-        "title": "天域生物：拟就控股股东违规减持所得提起诉讼并暂缓归还等额借款",
-        "impact": 0.768,
-        "sentiment": -0.833,
-        "theme": true,
-        "symbols": [
-          "603717"
         ]
       },
       {
@@ -259,6 +174,39 @@
         "theme": true,
         "symbols": [
           "600030"
+        ]
+      },
+      {
+        "ts": "2026-12-11 08:32",
+        "source": "东财全球资讯",
+        "title": "中信证券：AI服务器迭代为高端PCB铜箔带来明确需求增量",
+        "impact": 0.762,
+        "sentiment": 0.75,
+        "theme": true,
+        "symbols": [
+          "600030"
+        ]
+      },
+      {
+        "ts": "2026-12-08 08:06",
+        "source": "富途牛牛",
+        "title": "中信证券：AI密码学进展引发安全担忧，关注前沿模型监管收紧风险",
+        "impact": 0.759,
+        "sentiment": -0.726,
+        "theme": true,
+        "symbols": [
+          "600030"
+        ]
+      },
+      {
+        "ts": "2026-12-11 14:11",
+        "source": "东财全球资讯",
+        "title": "优刻得：乌兰察布数据中心运营情况良好",
+        "impact": 0.758,
+        "sentiment": 0.833,
+        "theme": true,
+        "symbols": [
+          "688158"
         ]
       }
     ],
@@ -321,16 +269,16 @@
       }
     ],
     "warnings": [
-      "2026-12-07 英文条目 1007 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
       "2026-12-08 英文条目 1287 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
-      "2026-12-09 英文条目 1298 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
+      "2026-12-09 英文条目 1298 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
+      "2026-12-10 英文条目 1104 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
     ]
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-11T15:38:24.985036+08:00",
-    "brief_at": "2026-12-11 15:42:57",
-    "watchlist_at": "2026-12-11T15:32:33.177375+08:00",
-    "news_at": "2026-12-11 15:40:08"
+    "sentiment_at": "2026-12-14T09:29:11.094536+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-12-14T09:27:27.649778+08:00",
+    "news_at": "2026-12-14 09:29:29"
   }
 }

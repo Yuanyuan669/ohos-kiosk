@@ -1,18 +1,70 @@
 {
-  "generated_at": "2026-12-14T15:02:17+08:00",
+  "generated_at": "2026-12-14T15:44:07+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-14T15:01:16.771776+08:00",
+    "generated_at": "2026-12-14T15:38:28.449186+08:00",
     "date": "2026-12-14",
-    "turnover_yi": 14936.2,
+    "turnover_yi": 14991.4,
     "sentiment_score": 65,
     "sentiment_label": "偏热",
     "up_count": 241,
     "down_count": 91,
     "advance_decline_ratio": 2.65,
-    "indices": [],
-    "top_sectors": [],
-    "nation_team": null
+    "indices": [
+      {
+        "name": "上证指数",
+        "close": 3632.59,
+        "pct": 0.1
+      },
+      {
+        "name": "深证成指",
+        "close": 10748.88,
+        "pct": 0.6
+      },
+      {
+        "name": "创业板指",
+        "close": 2322.64,
+        "pct": 0.25
+      }
+    ],
+    "top_sectors": [
+      {
+        "name": "汽车整车",
+        "pct": 2.95,
+        "net_in_yi": 12.5
+      },
+      {
+        "name": "电网设备",
+        "pct": 2.62,
+        "net_in_yi": 8.3
+      },
+      {
+        "name": "电力",
+        "pct": 2.5,
+        "net_in_yi": 15.6
+      },
+      {
+        "name": "中药",
+        "pct": 2.09,
+        "net_in_yi": 7.6
+      },
+      {
+        "name": "机场航运",
+        "pct": 1.95,
+        "net_in_yi": -1.0
+      }
+    ],
+    "nation_team": {
+      "turnover_date": "2026-12-14",
+      "shares_date": "2026-12-11",
+      "is_today": true,
+      "activity": "缩量",
+      "ratio_vs_median": 0.58,
+      "tier1_turnover_yi": 29.4,
+      "confirmed_creation_yi": 1.6,
+      "stance": "无明显动作",
+      "confidence": "mid"
+    }
   },
   "watchlist": [
     {
@@ -20,16 +72,16 @@
       "name": "华升股份",
       "price": 6.84,
       "pct": -10.0,
-      "turnover_rate": 1.63,
+      "turnover_rate": 1.65,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
       "symbol": "300888",
       "name": "稳健医疗",
-      "price": 30.32,
-      "pct": 4.99,
-      "turnover_rate": 1.56,
+      "price": 30.31,
+      "pct": 4.95,
+      "turnover_rate": 1.58,
       "sw_l1": "美容护理",
       "sw_l2": "个护用品"
     },
@@ -38,7 +90,7 @@
       "name": "中国核建",
       "price": 9.08,
       "pct": 4.01,
-      "turnover_rate": 1.12,
+      "turnover_rate": 1.14,
       "sw_l1": "建筑装饰",
       "sw_l2": "基础建设"
     },
@@ -47,68 +99,68 @@
       "name": "大连电瓷",
       "price": 12.88,
       "pct": 2.96,
-      "turnover_rate": 8.49,
+      "turnover_rate": 8.56,
       "sw_l1": "电力设备",
       "sw_l2": "电网设备"
     },
     {
       "symbol": "600161",
       "name": "天坛生物",
-      "price": 11.54,
-      "pct": 2.85,
-      "turnover_rate": 0.72,
+      "price": 11.52,
+      "pct": 2.67,
+      "turnover_rate": 0.73,
       "sw_l1": "医药生物",
       "sw_l2": "生物制品"
     },
     {
+      "symbol": "603122",
+      "name": "合富中国",
+      "price": 10.65,
+      "pct": -2.29,
+      "turnover_rate": 7.9,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
+    },
+    {
+      "symbol": "000009",
+      "name": "中国宝安",
+      "price": 6.12,
+      "pct": 2.0,
+      "turnover_rate": 0.74,
+      "sw_l1": "电力设备",
+      "sw_l2": "电池"
+    },
+    {
       "symbol": "002155",
       "name": "湖南黄金",
-      "price": 17.92,
-      "pct": 2.05,
-      "turnover_rate": 2.55,
+      "price": 17.9,
+      "pct": 1.94,
+      "turnover_rate": 2.56,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
       "symbol": "002670",
       "name": "国盛证券",
-      "price": 10.03,
-      "pct": 2.03,
-      "turnover_rate": 1.93,
+      "price": 10.02,
+      "pct": 1.93,
+      "turnover_rate": 1.96,
       "sw_l1": "非银金融",
       "sw_l2": "证券Ⅱ"
     },
     {
-      "symbol": "603122",
-      "name": "合富中国",
-      "price": 10.68,
-      "pct": -2.02,
-      "turnover_rate": 7.77,
-      "sw_l1": "医药生物",
-      "sw_l2": "医药商业"
-    },
-    {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 72.41,
-      "pct": -1.99,
-      "turnover_rate": 1.55,
+      "price": 72.5,
+      "pct": -1.87,
+      "turnover_rate": 1.57,
       "sw_l1": "电子",
       "sw_l2": "元件"
-    },
-    {
-      "symbol": "000009",
-      "name": "中国宝安",
-      "price": 6.11,
-      "pct": 1.83,
-      "turnover_rate": 0.73,
-      "sw_l1": "电力设备",
-      "sw_l2": "电池"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-14 15:01:30",
+    "generated_at": "2026-12-14 15:40:22",
     "range": "2026-12-08 ~ 2026-12-13",
     "kpi": {
       "total": 17022,
@@ -280,9 +332,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-14T15:01:16.771776+08:00",
-    "brief_at": "",
-    "watchlist_at": "2026-12-14T14:58:17.252633+08:00",
-    "news_at": "2026-12-14 15:01:30"
+    "sentiment_at": "2026-12-14T15:38:28.449186+08:00",
+    "brief_at": "2026-12-14 15:43:10",
+    "watchlist_at": "2026-12-14T15:32:30.975159+08:00",
+    "news_at": "2026-12-14 15:40:22"
   }
 }

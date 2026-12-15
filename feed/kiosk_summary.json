@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-15T14:26:20+08:00",
+  "generated_at": "2026-12-15T14:46:32+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-15T14:25:20.533669+08:00",
+    "generated_at": "2026-12-15T14:45:29.953849+08:00",
     "date": "2026-12-15",
-    "turnover_yi": 11843.7,
+    "turnover_yi": 12685.5,
     "sentiment_score": 50,
     "sentiment_label": "中性",
-    "up_count": 174,
-    "down_count": 153,
-    "advance_decline_ratio": 1.14,
+    "up_count": 162,
+    "down_count": 158,
+    "advance_decline_ratio": 1.03,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -20,95 +20,95 @@
       "name": "华升股份",
       "price": 6.16,
       "pct": -9.94,
-      "turnover_rate": 1.21,
+      "turnover_rate": 1.27,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
       "symbol": "002281",
       "name": "光迅科技",
-      "price": 108.52,
-      "pct": 6.62,
-      "turnover_rate": 7.92,
+      "price": 107.52,
+      "pct": 5.64,
+      "turnover_rate": 8.48,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
       "symbol": "603530",
       "name": "神马电力",
-      "price": 38.0,
-      "pct": 2.73,
-      "turnover_rate": 0.7,
-      "sw_l1": "电力设备",
-      "sw_l2": "电网设备"
-    },
-    {
-      "symbol": "002606",
-      "name": "大连电瓷",
-      "price": 13.13,
-      "pct": 1.94,
-      "turnover_rate": 4.82,
+      "price": 38.15,
+      "pct": 3.14,
+      "turnover_rate": 0.76,
       "sw_l1": "电力设备",
       "sw_l2": "电网设备"
     },
     {
       "symbol": "603122",
       "name": "合富中国",
-      "price": 10.45,
-      "pct": -1.88,
-      "turnover_rate": 4.33,
+      "price": 10.42,
+      "pct": -2.16,
+      "turnover_rate": 4.63,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
       "symbol": "002155",
       "name": "湖南黄金",
-      "price": 18.23,
-      "pct": 1.84,
-      "turnover_rate": 1.7,
+      "price": 18.25,
+      "pct": 1.96,
+      "turnover_rate": 1.81,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
+      "symbol": "002606",
+      "name": "大连电瓷",
+      "price": 13.13,
+      "pct": 1.94,
+      "turnover_rate": 5.29,
+      "sw_l1": "电力设备",
+      "sw_l2": "电网设备"
+    },
+    {
       "symbol": "300888",
       "name": "稳健医疗",
-      "price": 30.8,
-      "pct": 1.62,
-      "turnover_rate": 1.05,
+      "price": 30.81,
+      "pct": 1.65,
+      "turnover_rate": 1.11,
       "sw_l1": "美容护理",
       "sw_l2": "个护用品"
     },
     {
-      "symbol": "000617",
-      "name": "中油资本",
-      "price": 6.21,
-      "pct": -1.43,
-      "turnover_rate": 0.28,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
-    },
-    {
-      "symbol": "000712",
-      "name": "锦龙股份",
-      "price": 7.67,
-      "pct": -1.41,
-      "turnover_rate": 1.51,
-      "sw_l1": "非银金融",
-      "sw_l2": "证券Ⅱ"
-    },
-    {
       "symbol": "601899",
       "name": "紫金矿业",
-      "price": 24.65,
-      "pct": -1.4,
-      "turnover_rate": 0.5,
+      "price": 24.64,
+      "pct": -1.44,
+      "turnover_rate": 0.53,
       "sw_l1": "有色金属",
       "sw_l2": "工业金属"
+    },
+    {
+      "symbol": "001227",
+      "name": "兰州银行",
+      "price": 2.11,
+      "pct": 1.44,
+      "turnover_rate": 2.7,
+      "sw_l1": "银行",
+      "sw_l2": "城商行Ⅱ"
+    },
+    {
+      "symbol": "002966",
+      "name": "苏州银行",
+      "price": 9.68,
+      "pct": 1.36,
+      "turnover_rate": 0.66,
+      "sw_l1": "银行",
+      "sw_l2": "城商行Ⅱ"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-15 14:25:35",
+    "generated_at": "2026-12-15 14:45:45",
     "range": "2026-12-09 ~ 2026-12-14",
     "kpi": {
       "total": 14619,
@@ -279,9 +279,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-15T14:25:20.533669+08:00",
+    "sentiment_at": "2026-12-15T14:45:29.953849+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-15T14:21:45.975655+08:00",
-    "news_at": "2026-12-15 14:25:35"
+    "watchlist_at": "2026-12-15T14:41:59.583698+08:00",
+    "news_at": "2026-12-15 14:45:45"
   }
 }

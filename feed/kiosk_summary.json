@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T14:45:51+08:00",
+  "generated_at": "2026-12-16T15:01:38+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-16T14:44:51.047047+08:00",
+    "generated_at": "2026-12-16T15:00:36.404657+08:00",
     "date": "2026-12-16",
-    "turnover_yi": 13142.0,
+    "turnover_yi": 14042.7,
     "sentiment_score": 40,
     "sentiment_label": "偏冷",
-    "up_count": 118,
-    "down_count": 208,
-    "advance_decline_ratio": 0.57,
+    "up_count": 114,
+    "down_count": 217,
+    "advance_decline_ratio": 0.53,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,36 +18,36 @@
     {
       "symbol": "300308",
       "name": "中际旭创",
-      "price": 446.27,
-      "pct": 6.72,
-      "turnover_rate": 4.03,
+      "price": 444.98,
+      "pct": 6.41,
+      "turnover_rate": 4.26,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "002384",
-      "name": "东山精密",
-      "price": 77.22,
-      "pct": 4.2,
-      "turnover_rate": 7.92,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
-    },
-    {
       "symbol": "300888",
       "name": "稳健医疗",
-      "price": 29.55,
-      "pct": -4.06,
-      "turnover_rate": 1.0,
+      "price": 29.5,
+      "pct": -4.22,
+      "turnover_rate": 1.08,
       "sw_l1": "美容护理",
       "sw_l2": "个护用品"
     },
     {
+      "symbol": "002384",
+      "name": "东山精密",
+      "price": 77.11,
+      "pct": 4.05,
+      "turnover_rate": 8.53,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
+    },
+    {
       "symbol": "600737",
       "name": "中粮糖业",
-      "price": 12.32,
-      "pct": -2.76,
-      "turnover_rate": 1.24,
+      "price": 12.31,
+      "pct": -2.84,
+      "turnover_rate": 1.33,
       "sw_l1": "农林牧渔",
       "sw_l2": "农产品加工"
     },
@@ -56,59 +56,59 @@
       "name": "海德股份",
       "price": 4.04,
       "pct": -2.42,
-      "turnover_rate": 0.68,
+      "turnover_rate": 0.74,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     },
     {
+      "symbol": "603122",
+      "name": "合富中国",
+      "price": 10.2,
+      "pct": -2.3,
+      "turnover_rate": 4.34,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
+    },
+    {
       "symbol": "300285",
       "name": "国瓷材料",
-      "price": 38.79,
-      "pct": 2.27,
-      "turnover_rate": 3.68,
+      "price": 38.73,
+      "pct": 2.11,
+      "turnover_rate": 4.07,
       "sw_l1": "电子",
       "sw_l2": "电子化学品Ⅱ"
     },
     {
-      "symbol": "603122",
-      "name": "合富中国",
-      "price": 10.24,
-      "pct": -1.92,
-      "turnover_rate": 3.75,
-      "sw_l1": "医药生物",
-      "sw_l2": "医药商业"
+      "symbol": "001227",
+      "name": "兰州银行",
+      "price": 2.06,
+      "pct": -1.9,
+      "turnover_rate": 2.34,
+      "sw_l1": "银行",
+      "sw_l2": "城商行Ⅱ"
     },
     {
       "symbol": "002788",
       "name": "鹭燕医药",
       "price": 8.84,
       "pct": -1.78,
-      "turnover_rate": 1.09,
+      "turnover_rate": 1.18,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
-      "symbol": "000657",
-      "name": "中钨高新",
-      "price": 36.52,
-      "pct": 1.78,
-      "turnover_rate": 3.03,
-      "sw_l1": "有色金属",
-      "sw_l2": "小金属"
-    },
-    {
-      "symbol": "002423",
-      "name": "中粮资本",
-      "price": 8.98,
-      "pct": -1.64,
-      "turnover_rate": 0.35,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
+      "symbol": "600156",
+      "name": "华升股份",
+      "price": 6.26,
+      "pct": 1.62,
+      "turnover_rate": 16.12,
+      "sw_l1": "纺织服饰",
+      "sw_l2": "纺织制造"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-16 14:45:06",
+    "generated_at": "2026-12-16 15:00:51",
     "range": "2026-12-10 ~ 2026-12-15",
     "kpi": {
       "total": 12890,
@@ -278,9 +278,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-16T14:44:51.047047+08:00",
+    "sentiment_at": "2026-12-16T15:00:36.404657+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-16T14:41:32.474109+08:00",
-    "news_at": "2026-12-16 14:45:06"
+    "watchlist_at": "2026-12-16T14:58:21.987511+08:00",
+    "news_at": "2026-12-16 15:00:51"
   }
 }

@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T14:25:49+08:00",
+  "generated_at": "2026-12-16T14:45:51+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-16T14:24:48.689312+08:00",
+    "generated_at": "2026-12-16T14:44:51.047047+08:00",
     "date": "2026-12-16",
-    "turnover_yi": 12377.2,
+    "turnover_yi": 13142.0,
     "sentiment_score": 40,
     "sentiment_label": "偏冷",
-    "up_count": 130,
-    "down_count": 199,
-    "advance_decline_ratio": 0.65,
+    "up_count": 118,
+    "down_count": 208,
+    "advance_decline_ratio": 0.57,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,36 +18,36 @@
     {
       "symbol": "300308",
       "name": "中际旭创",
-      "price": 443.05,
-      "pct": 5.95,
-      "turnover_rate": 3.77,
+      "price": 446.27,
+      "pct": 6.72,
+      "turnover_rate": 4.03,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "300888",
-      "name": "稳健医疗",
-      "price": 29.59,
-      "pct": -3.93,
-      "turnover_rate": 0.93,
-      "sw_l1": "美容护理",
-      "sw_l2": "个护用品"
-    },
-    {
       "symbol": "002384",
       "name": "东山精密",
-      "price": 76.77,
-      "pct": 3.59,
-      "turnover_rate": 7.52,
+      "price": 77.22,
+      "pct": 4.2,
+      "turnover_rate": 7.92,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
+      "symbol": "300888",
+      "name": "稳健医疗",
+      "price": 29.55,
+      "pct": -4.06,
+      "turnover_rate": 1.0,
+      "sw_l1": "美容护理",
+      "sw_l2": "个护用品"
+    },
+    {
       "symbol": "600737",
       "name": "中粮糖业",
-      "price": 12.33,
-      "pct": -2.68,
-      "turnover_rate": 1.18,
+      "price": 12.32,
+      "pct": -2.76,
+      "turnover_rate": 1.24,
       "sw_l1": "农林牧渔",
       "sw_l2": "农产品加工"
     },
@@ -56,59 +56,59 @@
       "name": "海德股份",
       "price": 4.04,
       "pct": -2.42,
-      "turnover_rate": 0.64,
+      "turnover_rate": 0.68,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
+    },
+    {
+      "symbol": "300285",
+      "name": "国瓷材料",
+      "price": 38.79,
+      "pct": 2.27,
+      "turnover_rate": 3.68,
+      "sw_l1": "电子",
+      "sw_l2": "电子化学品Ⅱ"
     },
     {
       "symbol": "603122",
       "name": "合富中国",
       "price": 10.24,
       "pct": -1.92,
-      "turnover_rate": 3.57,
+      "turnover_rate": 3.75,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
       "symbol": "002788",
       "name": "鹭燕医药",
-      "price": 8.83,
-      "pct": -1.89,
-      "turnover_rate": 1.01,
+      "price": 8.84,
+      "pct": -1.78,
+      "turnover_rate": 1.09,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
+      "symbol": "000657",
+      "name": "中钨高新",
+      "price": 36.52,
+      "pct": 1.78,
+      "turnover_rate": 3.03,
+      "sw_l1": "有色金属",
+      "sw_l2": "小金属"
+    },
+    {
       "symbol": "002423",
       "name": "中粮资本",
-      "price": 8.97,
-      "pct": -1.75,
-      "turnover_rate": 0.32,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
-    },
-    {
-      "symbol": "300294",
-      "name": "博雅生物",
-      "price": 11.93,
-      "pct": -1.65,
-      "turnover_rate": 0.74,
-      "sw_l1": "医药生物",
-      "sw_l2": "生物制品"
-    },
-    {
-      "symbol": "000563",
-      "name": "陕国投Ａ",
-      "price": 2.7,
-      "pct": -1.46,
-      "turnover_rate": 0.63,
+      "price": 8.98,
+      "pct": -1.64,
+      "turnover_rate": 0.35,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-16 14:25:03",
+    "generated_at": "2026-12-16 14:45:06",
     "range": "2026-12-10 ~ 2026-12-15",
     "kpi": {
       "total": 12890,
@@ -278,9 +278,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-16T14:24:48.689312+08:00",
+    "sentiment_at": "2026-12-16T14:44:51.047047+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-16T14:21:36.049335+08:00",
-    "news_at": "2026-12-16 14:25:03"
+    "watchlist_at": "2026-12-16T14:41:32.474109+08:00",
+    "news_at": "2026-12-16 14:45:06"
   }
 }

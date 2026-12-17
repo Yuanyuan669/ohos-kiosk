@@ -1,70 +1,18 @@
 {
-  "generated_at": "2026-12-17T15:43:00+08:00",
+  "generated_at": "2026-12-17T19:45:09+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-17T15:37:40.049353+08:00",
+    "generated_at": "2026-12-17T19:39:09.645368+08:00",
     "date": "2026-12-17",
     "turnover_yi": 13605.7,
-    "sentiment_score": 40,
-    "sentiment_label": "偏冷",
+    "sentiment_score": 50,
+    "sentiment_label": "中性",
     "up_count": 114,
     "down_count": 216,
     "advance_decline_ratio": 0.53,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3616.04,
-        "pct": -0.17
-      },
-      {
-        "name": "深证成指",
-        "close": 10813.23,
-        "pct": 0.07
-      },
-      {
-        "name": "创业板指",
-        "close": 2366.47,
-        "pct": 0.31
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "消费电子",
-        "pct": 2.46,
-        "net_in_yi": 13.7
-      },
-      {
-        "name": "通信设备",
-        "pct": 1.76,
-        "net_in_yi": 7.9
-      },
-      {
-        "name": "软件开发",
-        "pct": 1.56,
-        "net_in_yi": -0.2
-      },
-      {
-        "name": "贵金属",
-        "pct": 1.48,
-        "net_in_yi": 14.4
-      },
-      {
-        "name": "计算机设备",
-        "pct": 1.43,
-        "net_in_yi": 1.3
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-12-17",
-      "shares_date": "2026-12-16",
-      "is_today": true,
-      "activity": "缩量",
-      "ratio_vs_median": 0.59,
-      "tier1_turnover_yi": 29.6,
-      "confirmed_creation_yi": 5.7,
-      "stance": "无明显动作",
-      "confidence": "mid"
-    }
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
   "watchlist": [
     {
@@ -160,7 +108,7 @@
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-17 15:39:24",
+    "generated_at": "2026-12-17 19:41:23",
     "range": "2026-12-11 ~ 2026-12-16",
     "kpi": {
       "total": 11213,
@@ -331,9 +279,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-17T15:37:40.049353+08:00",
-    "brief_at": "2026-12-17 15:42:10",
-    "watchlist_at": "2026-12-17T15:32:30.128015+08:00",
-    "news_at": "2026-12-17 15:39:24"
+    "sentiment_at": "2026-12-17T19:39:09.645368+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-12-17T19:32:18.603842+08:00",
+    "news_at": "2026-12-17 19:41:23"
   }
 }

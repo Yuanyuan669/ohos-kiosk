@@ -1,114 +1,114 @@
 {
-  "generated_at": "2026-12-17T10:08:49+08:00",
+  "generated_at": "2026-12-17T10:26:24+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-17T10:07:44.621577+08:00",
+    "generated_at": "2026-12-17T10:25:20.039144+08:00",
     "date": "2026-12-17",
-    "turnover_yi": 5021.4,
-    "sentiment_score": 65,
-    "sentiment_label": "偏热",
-    "up_count": 240,
-    "down_count": 86,
-    "advance_decline_ratio": 2.79,
+    "turnover_yi": 6185.5,
+    "sentiment_score": 60,
+    "sentiment_label": "中性",
+    "up_count": 200,
+    "down_count": 124,
+    "advance_decline_ratio": 1.61,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
   },
   "watchlist": [
     {
+      "symbol": "688183",
+      "name": "生益电子",
+      "price": 79.96,
+      "pct": 9.13,
+      "turnover_rate": 1.65,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
+    },
+    {
       "symbol": "600156",
       "name": "华升股份",
       "price": 5.72,
       "pct": -8.04,
-      "turnover_rate": 7.23,
+      "turnover_rate": 8.26,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
-      "symbol": "688183",
-      "name": "生益电子",
-      "price": 77.68,
-      "pct": 6.02,
-      "turnover_rate": 1.21,
+      "symbol": "002384",
+      "name": "东山精密",
+      "price": 81.98,
+      "pct": 6.3,
+      "turnover_rate": 5.76,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
       "symbol": "300308",
       "name": "中际旭创",
-      "price": 461.78,
-      "pct": 3.77,
-      "turnover_rate": 1.58,
+      "price": 464.59,
+      "pct": 4.4,
+      "turnover_rate": 1.91,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
-    },
-    {
-      "symbol": "002384",
-      "name": "东山精密",
-      "price": 79.58,
-      "pct": 3.19,
-      "turnover_rate": 3.78,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
     },
     {
       "symbol": "002281",
       "name": "光迅科技",
-      "price": 107.8,
-      "pct": 1.9,
-      "turnover_rate": 2.47,
+      "price": 109.18,
+      "pct": 3.2,
+      "turnover_rate": 3.1,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "603122",
-      "name": "合富中国",
-      "price": 10.03,
-      "pct": -1.57,
-      "turnover_rate": 1.31,
-      "sw_l1": "医药生物",
-      "sw_l2": "医药商业"
-    },
-    {
-      "symbol": "600938",
-      "name": "中国海油",
-      "price": 29.89,
-      "pct": 1.53,
-      "turnover_rate": 0.42,
-      "sw_l1": "",
-      "sw_l2": ""
-    },
-    {
-      "symbol": "002155",
-      "name": "湖南黄金",
-      "price": 18.35,
-      "pct": 1.44,
-      "turnover_rate": 0.63,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
-    },
-    {
-      "symbol": "603530",
-      "name": "神马电力",
-      "price": 38.4,
-      "pct": 1.27,
-      "turnover_rate": 0.15,
-      "sw_l1": "电力设备",
-      "sw_l2": "电网设备"
+      "symbol": "300285",
+      "name": "国瓷材料",
+      "price": 39.63,
+      "pct": 2.46,
+      "turnover_rate": 2.21,
+      "sw_l1": "电子",
+      "sw_l2": "电子化学品Ⅱ"
     },
     {
       "symbol": "002142",
       "name": "宁波银行",
-      "price": 34.94,
-      "pct": -1.24,
-      "turnover_rate": 0.1,
+      "price": 34.56,
+      "pct": -2.32,
+      "turnover_rate": 0.2,
       "sw_l1": "银行",
       "sw_l2": "城商行Ⅱ"
+    },
+    {
+      "symbol": "603530",
+      "name": "神马电力",
+      "price": 38.59,
+      "pct": 1.77,
+      "turnover_rate": 0.21,
+      "sw_l1": "电力设备",
+      "sw_l2": "电网设备"
+    },
+    {
+      "symbol": "600176",
+      "name": "中国巨石",
+      "price": 28.99,
+      "pct": 1.43,
+      "turnover_rate": 0.76,
+      "sw_l1": "建筑材料",
+      "sw_l2": "玻璃玻纤"
+    },
+    {
+      "symbol": "600938",
+      "name": "中国海油",
+      "price": 29.85,
+      "pct": 1.39,
+      "turnover_rate": 0.56,
+      "sw_l1": "",
+      "sw_l2": ""
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-17 10:08:01",
+    "generated_at": "2026-12-17 10:25:34",
     "range": "2026-12-11 ~ 2026-12-16",
     "kpi": {
       "total": 11213,
@@ -279,9 +279,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-17T10:07:44.621577+08:00",
+    "sentiment_at": "2026-12-17T10:25:20.039144+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-17T10:01:51.509039+08:00",
-    "news_at": "2026-12-17 10:08:01"
+    "watchlist_at": "2026-12-17T10:21:32.313592+08:00",
+    "news_at": "2026-12-17 10:25:34"
   }
 }

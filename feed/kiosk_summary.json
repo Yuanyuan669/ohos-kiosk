@@ -1,195 +1,125 @@
 {
-  "generated_at": "2026-12-17T19:45:09+08:00",
+  "generated_at": "2026-12-18T09:30:34+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-17T19:39:09.645368+08:00",
-    "date": "2026-12-17",
-    "turnover_yi": 13605.7,
-    "sentiment_score": 50,
-    "sentiment_label": "中性",
-    "up_count": 114,
-    "down_count": 216,
-    "advance_decline_ratio": 0.53,
+    "generated_at": "2026-12-18T09:29:03.056815+08:00",
+    "date": "2026-12-18",
+    "turnover_yi": 138.9,
+    "sentiment_score": 65,
+    "sentiment_label": "偏热",
+    "up_count": 243,
+    "down_count": 64,
+    "advance_decline_ratio": 3.8,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
   },
   "watchlist": [
     {
-      "symbol": "600156",
-      "name": "华升股份",
-      "price": 5.69,
-      "pct": -8.52,
-      "turnover_rate": 14.89,
-      "sw_l1": "纺织服饰",
-      "sw_l2": "纺织制造"
-    },
-    {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 78.21,
-      "pct": 6.74,
-      "turnover_rate": 2.98,
+      "price": 80.2,
+      "pct": 2.54,
+      "turnover_rate": 0.02,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
-      "symbol": "002384",
-      "name": "东山精密",
-      "price": 81.84,
-      "pct": 6.12,
-      "turnover_rate": 12.28,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
-    },
-    {
-      "symbol": "300308",
-      "name": "中际旭创",
-      "price": 457.99,
-      "pct": 2.92,
-      "turnover_rate": 3.69,
+      "symbol": "002281",
+      "name": "光迅科技",
+      "price": 109.5,
+      "pct": 2.43,
+      "turnover_rate": 0.07,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "600161",
-      "name": "天坛生物",
-      "price": 11.13,
-      "pct": -2.79,
-      "turnover_rate": 0.65,
-      "sw_l1": "医药生物",
-      "sw_l2": "生物制品"
+      "symbol": "300285",
+      "name": "国瓷材料",
+      "price": 39.59,
+      "pct": 2.22,
+      "turnover_rate": 0.03,
+      "sw_l1": "电子",
+      "sw_l2": "电子化学品Ⅱ"
     },
     {
-      "symbol": "601899",
-      "name": "紫金矿业",
-      "price": 25.25,
-      "pct": 2.43,
-      "turnover_rate": 0.85,
+      "symbol": "300308",
+      "name": "中际旭创",
+      "price": 467.98,
+      "pct": 2.18,
+      "turnover_rate": 0.05,
+      "sw_l1": "通信",
+      "sw_l2": "通信设备"
+    },
+    {
+      "symbol": "002384",
+      "name": "东山精密",
+      "price": 83.4,
+      "pct": 1.91,
+      "turnover_rate": 0.16,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
+    },
+    {
+      "symbol": "000657",
+      "name": "中钨高新",
+      "price": 36.85,
+      "pct": 1.91,
+      "turnover_rate": 0.02,
       "sw_l1": "有色金属",
-      "sw_l2": "工业金属"
+      "sw_l2": "小金属"
     },
     {
-      "symbol": "002142",
-      "name": "宁波银行",
-      "price": 34.58,
-      "pct": -2.26,
-      "turnover_rate": 0.62,
-      "sw_l1": "银行",
-      "sw_l2": "城商行Ⅱ"
-    },
-    {
-      "symbol": "603530",
-      "name": "神马电力",
-      "price": 38.74,
-      "pct": 2.16,
-      "turnover_rate": 0.71,
-      "sw_l1": "电力设备",
-      "sw_l2": "电网设备"
-    },
-    {
-      "symbol": "002155",
-      "name": "湖南黄金",
-      "price": 18.42,
-      "pct": 1.82,
-      "turnover_rate": 1.86,
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 39.99,
+      "pct": 1.7,
+      "turnover_rate": 0.02,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
-      "symbol": "002945",
-      "name": "华林证券",
-      "price": 14.7,
-      "pct": 1.59,
-      "turnover_rate": 0.61,
+      "symbol": "600156",
+      "name": "华升股份",
+      "price": 5.77,
+      "pct": 1.41,
+      "turnover_rate": 0.29,
+      "sw_l1": "纺织服饰",
+      "sw_l2": "纺织制造"
+    },
+    {
+      "symbol": "600176",
+      "name": "中国巨石",
+      "price": 29.04,
+      "pct": 1.15,
+      "turnover_rate": 0.02,
+      "sw_l1": "建筑材料",
+      "sw_l2": "玻璃玻纤"
+    },
+    {
+      "symbol": "000567",
+      "name": "海德股份",
+      "price": 4.07,
+      "pct": 0.99,
+      "turnover_rate": 0.01,
       "sw_l1": "非银金融",
-      "sw_l2": "证券Ⅱ"
+      "sw_l2": "多元金融"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-17 19:41:23",
-    "range": "2026-12-11 ~ 2026-12-16",
+    "generated_at": "2026-12-18 09:29:22",
+    "range": "2026-12-12 ~ 2026-12-16",
     "kpi": {
-      "total": 11213,
-      "themed": 4717,
-      "avg_impact": 0.431,
-      "pos": 2610,
-      "neg": 3050,
+      "total": 7521,
+      "themed": 3127,
+      "avg_impact": 0.436,
+      "pos": 1812,
+      "neg": 2004,
       "alerts": 100,
-      "sources": 39
+      "sources": 38
     },
     "top": [
-      {
-        "ts": "2026-12-11 21:50",
-        "source": "财联社",
-        "title": "北交所：本周将退市风险警示股票*ST田野、*ST同辉、*ST康乐列为重点监控股票",
-        "impact": 0.809,
-        "sentiment": -0.796,
-        "theme": true,
-        "symbols": [
-          "920023",
-          "920090",
-          "920575"
-        ]
-      },
-      {
-        "ts": "2026-12-11 21:49",
-        "source": "富途牛牛",
-        "title": "北交所：本周将退市风险警示股票*ST田野、*ST同辉、*ST康乐列为重点监控股票",
-        "impact": 0.783,
-        "sentiment": -0.773,
-        "theme": true,
-        "symbols": [
-          "920023",
-          "920090",
-          "920575"
-        ]
-      },
-      {
-        "ts": "2026-12-11 20:18",
-        "source": "东财全球资讯",
-        "title": "晶华微：可能被实施重大违法强制退市 12月15日起被实施退市风险警示A股简称变更为“*ST晶华”",
-        "impact": 0.774,
-        "sentiment": -0.896,
-        "theme": true,
-        "symbols": [
-          "688130"
-        ]
-      },
-      {
-        "ts": "2026-12-11 18:27",
-        "source": "财联社",
-        "title": "天普股份：实际控制人杨龚轶凡、控股股东一致行动人中昊芯英及原实控人尤建义涉嫌信息披露违法违规 遭证监会立案",
-        "impact": 0.766,
-        "sentiment": -0.826,
-        "theme": true,
-        "symbols": [
-          "605255"
-        ]
-      },
-      {
-        "ts": "2026-12-11 18:27",
-        "source": "同花顺7x24",
-        "title": "天普股份：实控人杨龚轶凡等三方因涉嫌信息披露违法违规被证监会立案",
-        "impact": 0.765,
-        "sentiment": -0.8,
-        "theme": true,
-        "symbols": [
-          "605255"
-        ]
-      },
-      {
-        "ts": "2026-12-11 08:32",
-        "source": "东财全球资讯",
-        "title": "中信证券：AI服务器迭代为高端PCB铜箔带来明确需求增量",
-        "impact": 0.762,
-        "sentiment": 0.75,
-        "theme": true,
-        "symbols": [
-          "600030"
-        ]
-      },
       {
         "ts": "2026-12-15 19:53",
         "source": "东财全球资讯",
@@ -210,6 +140,73 @@
         "theme": true,
         "symbols": [
           "002506"
+        ]
+      },
+      {
+        "ts": "2026-12-14 18:50",
+        "source": "东财全球资讯",
+        "title": "ST朗进：公司及实控人之一李敬茂涉嫌信息披露违法违规 遭证监会立案",
+        "impact": 0.756,
+        "sentiment": -0.826,
+        "theme": true,
+        "symbols": [
+          "300594"
+        ]
+      },
+      {
+        "ts": "2026-12-16 21:31",
+        "source": "富途牛牛",
+        "title": "ST能特：收到《行政处罚事先告知书》 将叠加实施其他风险警示",
+        "impact": 0.756,
+        "sentiment": -0.815,
+        "theme": true,
+        "symbols": [
+          "002102"
+        ]
+      },
+      {
+        "ts": "2026-12-14 19:03",
+        "source": "东财全球资讯",
+        "title": "中巨芯：拟3000万元-5000万元回购公司股份 回购价不超24.91元/股",
+        "impact": 0.75,
+        "sentiment": 0.8,
+        "theme": true,
+        "symbols": [
+          "688549"
+        ]
+      },
+      {
+        "ts": "2026-12-15 17:47",
+        "source": "东财全球资讯",
+        "title": "2连板中恒电气：股票交易异常波动 宁德时代增资事项有序推进",
+        "impact": 0.747,
+        "sentiment": 0.789,
+        "theme": true,
+        "symbols": [
+          "002364",
+          "300750"
+        ]
+      },
+      {
+        "ts": "2026-12-14 21:22",
+        "source": "东财全球资讯",
+        "title": "4连板华新精科：拟回购2500万元至5000万元股份",
+        "impact": 0.747,
+        "sentiment": 0.789,
+        "theme": true,
+        "symbols": [
+          "603370"
+        ]
+      },
+      {
+        "ts": "2026-12-14 18:18",
+        "source": "东财全球资讯",
+        "title": "*ST东珠：股票触及交易类强制退市 12月15日起停牌",
+        "impact": 0.747,
+        "sentiment": -0.789,
+        "theme": true,
+        "symbols": [
+          "603359"
         ]
       }
     ],
@@ -272,16 +269,15 @@
       }
     ],
     "warnings": [
-      "2026-12-11 英文条目 1235 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
       "2026-12-14 英文条目 1025 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）",
       "2026-12-15 英文条目 1103 条 > 1000 阈值（统计提示：该日如需重打分应转 Windows；当前无需操作）"
     ]
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-17T19:39:09.645368+08:00",
+    "sentiment_at": "2026-12-18T09:29:03.056815+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-17T19:32:18.603842+08:00",
-    "news_at": "2026-12-17 19:41:23"
+    "watchlist_at": "2026-12-18T09:27:27.354540+08:00",
+    "news_at": "2026-12-18 09:29:22"
   }
 }

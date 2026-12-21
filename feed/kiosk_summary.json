@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T13:06:40+08:00",
+  "generated_at": "2026-12-21T13:26:09+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-21T13:05:42.624025+08:00",
+    "generated_at": "2026-12-21T13:25:11.594674+08:00",
     "date": "2026-12-21",
-    "turnover_yi": 9458.6,
+    "turnover_yi": 10193.9,
     "sentiment_score": 60,
     "sentiment_label": "中性",
-    "up_count": 203,
-    "down_count": 127,
-    "advance_decline_ratio": 1.6,
+    "up_count": 216,
+    "down_count": 117,
+    "advance_decline_ratio": 1.85,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,97 +18,97 @@
     {
       "symbol": "600988",
       "name": "赤峰黄金",
-      "price": 35.92,
-      "pct": -8.16,
-      "turnover_rate": 4.21,
+      "price": 35.95,
+      "pct": -8.08,
+      "turnover_rate": 4.48,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
       "symbol": "002670",
       "name": "国盛证券",
-      "price": 10.57,
-      "pct": 5.81,
-      "turnover_rate": 2.02,
+      "price": 10.53,
+      "pct": 5.41,
+      "turnover_rate": 2.1,
       "sw_l1": "非银金融",
       "sw_l2": "证券Ⅱ"
     },
     {
       "symbol": "002647",
       "name": "仁东控股",
-      "price": 6.15,
-      "pct": 4.06,
-      "turnover_rate": 2.55,
+      "price": 6.14,
+      "pct": 3.89,
+      "turnover_rate": 2.64,
+      "sw_l1": "非银金融",
+      "sw_l2": "多元金融"
+    },
+    {
+      "symbol": "603122",
+      "name": "合富中国",
+      "price": 10.33,
+      "pct": 3.4,
+      "turnover_rate": 7.08,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
+    },
+    {
+      "symbol": "001236",
+      "name": "弘业期货",
+      "price": 6.45,
+      "pct": 3.2,
+      "turnover_rate": 0.71,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     },
     {
       "symbol": "300803",
       "name": "指南针",
-      "price": 45.09,
-      "pct": 3.54,
-      "turnover_rate": 1.48,
+      "price": 44.93,
+      "pct": 3.17,
+      "turnover_rate": 1.59,
       "sw_l1": "计算机",
       "sw_l2": "软件开发"
     },
     {
-      "symbol": "688183",
-      "name": "生益电子",
-      "price": 76.61,
-      "pct": 3.53,
-      "turnover_rate": 1.17,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
-    },
-    {
-      "symbol": "603122",
-      "name": "合富中国",
-      "price": 10.34,
-      "pct": 3.5,
-      "turnover_rate": 6.65,
-      "sw_l1": "医药生物",
-      "sw_l2": "医药商业"
-    },
-    {
       "symbol": "002797",
       "name": "第一创业",
-      "price": 5.43,
-      "pct": 3.23,
-      "turnover_rate": 0.77,
+      "price": 5.42,
+      "pct": 3.04,
+      "turnover_rate": 0.84,
       "sw_l1": "非银金融",
       "sw_l2": "证券Ⅱ"
     },
     {
-      "symbol": "001236",
-      "name": "弘业期货",
-      "price": 6.42,
-      "pct": 2.72,
-      "turnover_rate": 0.6,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
+      "symbol": "688183",
+      "name": "生益电子",
+      "price": 76.07,
+      "pct": 2.8,
+      "turnover_rate": 1.24,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
     },
     {
-      "symbol": "002961",
-      "name": "瑞达期货",
-      "price": 10.78,
-      "pct": 2.67,
-      "turnover_rate": 0.52,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
+      "symbol": "300294",
+      "name": "博雅生物",
+      "price": 12.2,
+      "pct": 2.78,
+      "turnover_rate": 0.63,
+      "sw_l1": "医药生物",
+      "sw_l2": "生物制品"
     },
     {
       "symbol": "600773",
       "name": "西藏城投",
-      "price": 7.49,
-      "pct": 2.46,
-      "turnover_rate": 0.85,
+      "price": 7.51,
+      "pct": 2.74,
+      "turnover_rate": 0.93,
       "sw_l1": "房地产",
       "sw_l2": "房地产开发"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-21 13:05:56",
+    "generated_at": "2026-12-21 13:25:26",
     "range": "2026-12-15 ~ 2026-12-20",
     "kpi": {
       "total": 10374,
@@ -276,9 +276,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-21T13:05:42.624025+08:00",
+    "sentiment_at": "2026-12-21T13:25:11.594674+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-21T13:01:46.885168+08:00",
-    "news_at": "2026-12-21 13:05:56"
+    "watchlist_at": "2026-12-21T13:21:28.314527+08:00",
+    "news_at": "2026-12-21 13:25:26"
   }
 }

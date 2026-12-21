@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T12:45:11+08:00",
+  "generated_at": "2026-12-21T13:06:40+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-21T12:44:12.183139+08:00",
+    "generated_at": "2026-12-21T13:05:42.624025+08:00",
     "date": "2026-12-21",
-    "turnover_yi": 9056.8,
+    "turnover_yi": 9458.6,
     "sentiment_score": 60,
     "sentiment_label": "中性",
-    "up_count": 200,
-    "down_count": 129,
-    "advance_decline_ratio": 1.55,
+    "up_count": 203,
+    "down_count": 127,
+    "advance_decline_ratio": 1.6,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,54 +18,63 @@
     {
       "symbol": "600988",
       "name": "赤峰黄金",
-      "price": 35.71,
-      "pct": -8.69,
-      "turnover_rate": 4.08,
+      "price": 35.92,
+      "pct": -8.16,
+      "turnover_rate": 4.21,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
       "symbol": "002670",
       "name": "国盛证券",
-      "price": 10.59,
-      "pct": 6.01,
-      "turnover_rate": 1.98,
+      "price": 10.57,
+      "pct": 5.81,
+      "turnover_rate": 2.02,
       "sw_l1": "非银金融",
       "sw_l2": "证券Ⅱ"
     },
     {
       "symbol": "002647",
       "name": "仁东控股",
-      "price": 6.16,
-      "pct": 4.23,
-      "turnover_rate": 2.53,
+      "price": 6.15,
+      "pct": 4.06,
+      "turnover_rate": 2.55,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     },
     {
       "symbol": "300803",
       "name": "指南针",
-      "price": 45.34,
-      "pct": 4.11,
-      "turnover_rate": 1.45,
+      "price": 45.09,
+      "pct": 3.54,
+      "turnover_rate": 1.48,
       "sw_l1": "计算机",
       "sw_l2": "软件开发"
     },
     {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 76.67,
-      "pct": 3.61,
-      "turnover_rate": 1.15,
+      "price": 76.61,
+      "pct": 3.53,
+      "turnover_rate": 1.17,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
+      "symbol": "603122",
+      "name": "合富中国",
+      "price": 10.34,
+      "pct": 3.5,
+      "turnover_rate": 6.65,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
+    },
+    {
       "symbol": "002797",
       "name": "第一创业",
-      "price": 5.41,
-      "pct": 2.85,
-      "turnover_rate": 0.72,
+      "price": 5.43,
+      "pct": 3.23,
+      "turnover_rate": 0.77,
       "sw_l1": "非银金融",
       "sw_l2": "证券Ⅱ"
     },
@@ -74,41 +83,32 @@
       "name": "弘业期货",
       "price": 6.42,
       "pct": 2.72,
-      "turnover_rate": 0.59,
+      "turnover_rate": 0.6,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
-    },
-    {
-      "symbol": "603122",
-      "name": "合富中国",
-      "price": 10.26,
-      "pct": 2.7,
-      "turnover_rate": 6.45,
-      "sw_l1": "医药生物",
-      "sw_l2": "医药商业"
     },
     {
       "symbol": "002961",
       "name": "瑞达期货",
       "price": 10.78,
       "pct": 2.67,
-      "turnover_rate": 0.51,
+      "turnover_rate": 0.52,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     },
     {
       "symbol": "600773",
       "name": "西藏城投",
-      "price": 7.5,
-      "pct": 2.6,
-      "turnover_rate": 0.83,
+      "price": 7.49,
+      "pct": 2.46,
+      "turnover_rate": 0.85,
       "sw_l1": "房地产",
       "sw_l2": "房地产开发"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-21 12:44:26",
+    "generated_at": "2026-12-21 13:05:56",
     "range": "2026-12-15 ~ 2026-12-20",
     "kpi": {
       "total": 10374,
@@ -276,9 +276,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-21T12:44:12.183139+08:00",
+    "sentiment_at": "2026-12-21T13:05:42.624025+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-21T12:41:30.247124+08:00",
-    "news_at": "2026-12-21 12:44:26"
+    "watchlist_at": "2026-12-21T13:01:46.885168+08:00",
+    "news_at": "2026-12-21 13:05:56"
   }
 }

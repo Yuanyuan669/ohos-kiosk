@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T13:45:37+08:00",
+  "generated_at": "2026-12-22T14:06:09+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-22T13:44:40.493556+08:00",
+    "generated_at": "2026-12-22T14:05:07.906370+08:00",
     "date": "2026-12-22",
-    "turnover_yi": 10924.7,
-    "sentiment_score": 45,
+    "turnover_yi": 11618.3,
+    "sentiment_score": 40,
     "sentiment_label": "偏冷",
-    "up_count": 139,
-    "down_count": 188,
-    "advance_decline_ratio": 0.74,
+    "up_count": 130,
+    "down_count": 191,
+    "advance_decline_ratio": 0.68,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,81 +18,81 @@
     {
       "symbol": "300308",
       "name": "中际旭创",
-      "price": 411.66,
-      "pct": -7.61,
-      "turnover_rate": 2.47,
+      "price": 409.42,
+      "pct": -8.12,
+      "turnover_rate": 2.82,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
       "symbol": "002281",
       "name": "光迅科技",
-      "price": 95.3,
-      "pct": -6.45,
-      "turnover_rate": 3.91,
+      "price": 94.87,
+      "pct": -6.87,
+      "turnover_rate": 4.15,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
       "symbol": "002384",
       "name": "东山精密",
-      "price": 73.33,
-      "pct": -6.24,
-      "turnover_rate": 5.25,
+      "price": 72.93,
+      "pct": -6.75,
+      "turnover_rate": 6.01,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 71.3,
-      "pct": -5.7,
-      "turnover_rate": 1.12,
+      "price": 70.76,
+      "pct": -6.41,
+      "turnover_rate": 1.25,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
       "symbol": "002647",
       "name": "仁东控股",
-      "price": 5.78,
-      "pct": -5.56,
-      "turnover_rate": 2.44,
+      "price": 5.77,
+      "pct": -5.72,
+      "turnover_rate": 2.58,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     },
     {
-      "symbol": "603122",
-      "name": "合富中国",
-      "price": 10.06,
-      "pct": -4.55,
-      "turnover_rate": 6.25,
-      "sw_l1": "医药生物",
-      "sw_l2": "医药商业"
-    },
-    {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 5.6,
-      "pct": -4.27,
-      "turnover_rate": 7.47,
+      "price": 5.55,
+      "pct": -5.13,
+      "turnover_rate": 7.75,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
+      "symbol": "603122",
+      "name": "合富中国",
+      "price": 10.04,
+      "pct": -4.74,
+      "turnover_rate": 6.46,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
+    },
+    {
       "symbol": "300285",
       "name": "国瓷材料",
-      "price": 36.6,
-      "pct": -4.06,
-      "turnover_rate": 2.67,
+      "price": 36.59,
+      "pct": -4.09,
+      "turnover_rate": 2.85,
       "sw_l1": "电子",
       "sw_l2": "电子化学品Ⅱ"
     },
     {
       "symbol": "600176",
       "name": "中国巨石",
-      "price": 27.52,
-      "pct": -2.76,
-      "turnover_rate": 1.32,
+      "price": 27.39,
+      "pct": -3.22,
+      "turnover_rate": 1.44,
       "sw_l1": "建筑材料",
       "sw_l2": "玻璃玻纤"
     },
@@ -101,14 +101,14 @@
       "name": "锦龙股份",
       "price": 7.54,
       "pct": -2.46,
-      "turnover_rate": 1.7,
+      "turnover_rate": 1.78,
       "sw_l1": "非银金融",
       "sw_l2": "证券Ⅱ"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-22 13:44:53",
+    "generated_at": "2026-12-22 14:05:22",
     "range": "2026-12-16 ~ 2026-12-21",
     "kpi": {
       "total": 9607,
@@ -275,9 +275,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-22T13:44:40.493556+08:00",
+    "sentiment_at": "2026-12-22T14:05:07.906370+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-22T13:41:33.141948+08:00",
-    "news_at": "2026-12-22 13:44:53"
+    "watchlist_at": "2026-12-22T14:01:47.207297+08:00",
+    "news_at": "2026-12-22 14:05:22"
   }
 }

@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-23T13:05:52+08:00",
+  "generated_at": "2026-12-23T13:25:46+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-23T13:04:51.705448+08:00",
+    "generated_at": "2026-12-23T13:24:45.831804+08:00",
     "date": "2026-12-23",
-    "turnover_yi": 7718.9,
+    "turnover_yi": 8490.9,
     "sentiment_score": 40,
     "sentiment_label": "偏冷",
-    "up_count": 113,
-    "down_count": 210,
-    "advance_decline_ratio": 0.54,
+    "up_count": 109,
+    "down_count": 218,
+    "advance_decline_ratio": 0.5,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -20,43 +20,43 @@
       "name": "合富中国",
       "price": 10.96,
       "pct": 10.04,
-      "turnover_rate": 11.29,
+      "turnover_rate": 12.12,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
-      "symbol": "300308",
-      "name": "中际旭创",
-      "price": 386.69,
-      "pct": -3.67,
-      "turnover_rate": 1.88,
-      "sw_l1": "通信",
-      "sw_l2": "通信设备"
-    },
-    {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 67.4,
-      "pct": -3.59,
-      "turnover_rate": 0.86,
+      "price": 66.96,
+      "pct": -4.22,
+      "turnover_rate": 0.99,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
+      "symbol": "300308",
+      "name": "中际旭创",
+      "price": 385.83,
+      "pct": -3.89,
+      "turnover_rate": 2.13,
+      "sw_l1": "通信",
+      "sw_l2": "通信设备"
+    },
+    {
       "symbol": "000567",
       "name": "海德股份",
-      "price": 3.98,
-      "pct": -3.4,
-      "turnover_rate": 0.96,
+      "price": 3.96,
+      "pct": -3.88,
+      "turnover_rate": 1.03,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     },
     {
       "symbol": "002384",
       "name": "东山精密",
-      "price": 69.3,
-      "pct": -3.27,
-      "turnover_rate": 3.94,
+      "price": 69.32,
+      "pct": -3.24,
+      "turnover_rate": 4.41,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
@@ -65,50 +65,50 @@
       "name": "苏州银行",
       "price": 9.74,
       "pct": 2.53,
-      "turnover_rate": 0.52,
-      "sw_l1": "银行",
-      "sw_l2": "城商行Ⅱ"
-    },
-    {
-      "symbol": "600156",
-      "name": "华升股份",
-      "price": 5.39,
-      "pct": -2.36,
-      "turnover_rate": 3.06,
-      "sw_l1": "纺织服饰",
-      "sw_l2": "纺织制造"
-    },
-    {
-      "symbol": "002948",
-      "name": "青岛银行",
-      "price": 6.73,
-      "pct": 2.28,
-      "turnover_rate": 0.68,
+      "turnover_rate": 0.57,
       "sw_l1": "银行",
       "sw_l2": "城商行Ⅱ"
     },
     {
       "symbol": "002281",
       "name": "光迅科技",
-      "price": 91.26,
-      "pct": -2.18,
-      "turnover_rate": 2.44,
+      "price": 91.09,
+      "pct": -2.36,
+      "turnover_rate": 2.69,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "000712",
-      "name": "锦龙股份",
-      "price": 7.36,
-      "pct": -1.87,
-      "turnover_rate": 1.11,
-      "sw_l1": "非银金融",
-      "sw_l2": "证券Ⅱ"
+      "symbol": "000657",
+      "name": "中钨高新",
+      "price": 35.17,
+      "pct": -2.31,
+      "turnover_rate": 2.07,
+      "sw_l1": "有色金属",
+      "sw_l2": "小金属"
+    },
+    {
+      "symbol": "600156",
+      "name": "华升股份",
+      "price": 5.4,
+      "pct": -2.17,
+      "turnover_rate": 3.31,
+      "sw_l1": "纺织服饰",
+      "sw_l2": "纺织制造"
+    },
+    {
+      "symbol": "002948",
+      "name": "青岛银行",
+      "price": 6.72,
+      "pct": 2.13,
+      "turnover_rate": 0.71,
+      "sw_l1": "银行",
+      "sw_l2": "城商行Ⅱ"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-23 13:05:06",
+    "generated_at": "2026-12-23 13:25:01",
     "range": "2026-12-17 ~ 2026-12-22",
     "kpi": {
       "total": 9302,
@@ -274,9 +274,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-23T13:04:51.705448+08:00",
+    "sentiment_at": "2026-12-23T13:24:45.831804+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-23T13:01:46.330587+08:00",
-    "news_at": "2026-12-23 13:05:06"
+    "watchlist_at": "2026-12-23T13:21:31.600743+08:00",
+    "news_at": "2026-12-23 13:25:01"
   }
 }

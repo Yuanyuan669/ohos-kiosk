@@ -1,114 +1,114 @@
 {
-  "generated_at": "2026-12-23T10:25:50+08:00",
+  "generated_at": "2026-12-23T10:46:08+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-23T10:24:48.023727+08:00",
+    "generated_at": "2026-12-23T10:45:07.447632+08:00",
     "date": "2026-12-23",
-    "turnover_yi": 5176.4,
-    "sentiment_score": 40,
-    "sentiment_label": "偏冷",
-    "up_count": 122,
-    "down_count": 199,
-    "advance_decline_ratio": 0.61,
+    "turnover_yi": 6056.2,
+    "sentiment_score": 50,
+    "sentiment_label": "中性",
+    "up_count": 153,
+    "down_count": 166,
+    "advance_decline_ratio": 0.92,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
   },
   "watchlist": [
     {
-      "symbol": "603122",
-      "name": "合富中国",
-      "price": 10.21,
-      "pct": 2.51,
-      "turnover_rate": 5.11,
-      "sw_l1": "医药生物",
-      "sw_l2": "医药商业"
-    },
-    {
       "symbol": "000567",
       "name": "海德股份",
-      "price": 4.03,
-      "pct": -2.18,
-      "turnover_rate": 0.62,
+      "price": 4.02,
+      "pct": -2.43,
+      "turnover_rate": 0.75,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     },
     {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 5.4,
-      "pct": -2.17,
-      "turnover_rate": 1.97,
+      "price": 5.41,
+      "pct": -1.99,
+      "turnover_rate": 2.49,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
+      "symbol": "601899",
+      "name": "紫金矿业",
+      "price": 25.27,
+      "pct": 1.98,
+      "turnover_rate": 0.38,
+      "sw_l1": "有色金属",
+      "sw_l2": "工业金属"
+    },
+    {
       "symbol": "002948",
       "name": "青岛银行",
-      "price": 6.71,
-      "pct": 1.98,
-      "turnover_rate": 0.48,
+      "price": 6.7,
+      "pct": 1.82,
+      "turnover_rate": 0.6,
+      "sw_l1": "银行",
+      "sw_l2": "城商行Ⅱ"
+    },
+    {
+      "symbol": "002966",
+      "name": "苏州银行",
+      "price": 9.66,
+      "pct": 1.68,
+      "turnover_rate": 0.41,
       "sw_l1": "银行",
       "sw_l2": "城商行Ⅱ"
     },
     {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 68.6,
-      "pct": -1.87,
-      "turnover_rate": 0.56,
+      "price": 68.75,
+      "pct": -1.66,
+      "turnover_rate": 0.67,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
-      "symbol": "002966",
-      "name": "苏州银行",
-      "price": 9.67,
-      "pct": 1.79,
-      "turnover_rate": 0.3,
-      "sw_l1": "银行",
-      "sw_l2": "城商行Ⅱ"
-    },
-    {
-      "symbol": "601899",
-      "name": "紫金矿业",
-      "price": 25.15,
-      "pct": 1.49,
-      "turnover_rate": 0.32,
-      "sw_l1": "有色金属",
-      "sw_l2": "工业金属"
-    },
-    {
       "symbol": "300285",
       "name": "国瓷材料",
-      "price": 36.5,
-      "pct": 1.33,
-      "turnover_rate": 1.08,
+      "price": 36.6,
+      "pct": 1.61,
+      "turnover_rate": 1.32,
       "sw_l1": "电子",
       "sw_l2": "电子化学品Ⅱ"
     },
     {
-      "symbol": "300308",
-      "name": "中际旭创",
-      "price": 396.24,
-      "pct": -1.29,
-      "turnover_rate": 1.09,
-      "sw_l1": "通信",
-      "sw_l2": "通信设备"
+      "symbol": "002961",
+      "name": "瑞达期货",
+      "price": 10.84,
+      "pct": 1.59,
+      "turnover_rate": 0.32,
+      "sw_l1": "非银金融",
+      "sw_l2": "多元金融"
+    },
+    {
+      "symbol": "603122",
+      "name": "合富中国",
+      "price": 10.11,
+      "pct": 1.51,
+      "turnover_rate": 5.98,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
     },
     {
       "symbol": "600490",
       "name": "鹏欣资源",
       "price": 4.96,
       "pct": 1.22,
-      "turnover_rate": 0.52,
+      "turnover_rate": 0.6,
       "sw_l1": "有色金属",
       "sw_l2": "工业金属"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-23 10:25:03",
+    "generated_at": "2026-12-23 10:45:23",
     "range": "2026-12-17 ~ 2026-12-22",
     "kpi": {
       "total": 9302,
@@ -274,9 +274,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-23T10:24:48.023727+08:00",
+    "sentiment_at": "2026-12-23T10:45:07.447632+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-23T10:21:31.800846+08:00",
-    "news_at": "2026-12-23 10:25:03"
+    "watchlist_at": "2026-12-23T10:41:32.674929+08:00",
+    "news_at": "2026-12-23 10:45:23"
   }
 }

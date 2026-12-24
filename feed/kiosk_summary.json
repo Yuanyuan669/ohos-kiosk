@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-24T14:46:34+08:00",
+  "generated_at": "2026-12-24T15:01:36+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-24T14:45:33.536258+08:00",
+    "generated_at": "2026-12-24T15:00:36.033830+08:00",
     "date": "2026-12-24",
-    "turnover_yi": 11171.0,
+    "turnover_yi": 12052.0,
     "sentiment_score": 50,
     "sentiment_label": "中性",
-    "up_count": 171,
-    "down_count": 154,
-    "advance_decline_ratio": 1.11,
+    "up_count": 162,
+    "down_count": 165,
+    "advance_decline_ratio": 0.98,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -20,16 +20,16 @@
       "name": "合富中国",
       "price": 12.06,
       "pct": 10.04,
-      "turnover_rate": 7.74,
+      "turnover_rate": 7.78,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
       "symbol": "000657",
       "name": "中钨高新",
-      "price": 33.02,
-      "pct": -4.1,
-      "turnover_rate": 3.25,
+      "price": 33.11,
+      "pct": -3.83,
+      "turnover_rate": 3.43,
       "sw_l1": "有色金属",
       "sw_l2": "小金属"
     },
@@ -38,77 +38,77 @@
       "name": "华升股份",
       "price": 5.21,
       "pct": -2.8,
-      "turnover_rate": 4.2,
+      "turnover_rate": 4.7,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
     },
     {
-      "symbol": "600988",
-      "name": "赤峰黄金",
-      "price": 33.61,
-      "pct": -2.18,
-      "turnover_rate": 2.99,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
-    },
-    {
-      "symbol": "002155",
-      "name": "湖南黄金",
-      "price": 17.83,
-      "pct": 2.12,
-      "turnover_rate": 1.31,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
-    },
-    {
       "symbol": "603530",
       "name": "神马电力",
-      "price": 38.23,
-      "pct": 1.97,
-      "turnover_rate": 0.93,
+      "price": 38.34,
+      "pct": 2.27,
+      "turnover_rate": 0.98,
       "sw_l1": "电力设备",
       "sw_l2": "电网设备"
     },
     {
-      "symbol": "300803",
-      "name": "指南针",
-      "price": 43.61,
-      "pct": 1.82,
-      "turnover_rate": 1.2,
-      "sw_l1": "计算机",
-      "sw_l2": "软件开发"
-    },
-    {
-      "symbol": "002281",
-      "name": "光迅科技",
-      "price": 90.67,
-      "pct": 1.74,
-      "turnover_rate": 3.03,
-      "sw_l1": "通信",
-      "sw_l2": "通信设备"
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 33.59,
+      "pct": -2.24,
+      "turnover_rate": 3.19,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
     },
     {
       "symbol": "300285",
       "name": "国瓷材料",
-      "price": 35.33,
-      "pct": 1.67,
-      "turnover_rate": 2.37,
+      "price": 35.47,
+      "pct": 2.07,
+      "turnover_rate": 2.62,
       "sw_l1": "电子",
       "sw_l2": "电子化学品Ⅱ"
     },
     {
+      "symbol": "002670",
+      "name": "国盛证券",
+      "price": 10.41,
+      "pct": 1.96,
+      "turnover_rate": 1.6,
+      "sw_l1": "非银金融",
+      "sw_l2": "证券Ⅱ"
+    },
+    {
+      "symbol": "300803",
+      "name": "指南针",
+      "price": 43.66,
+      "pct": 1.94,
+      "turnover_rate": 1.33,
+      "sw_l1": "计算机",
+      "sw_l2": "软件开发"
+    },
+    {
+      "symbol": "002155",
+      "name": "湖南黄金",
+      "price": 17.79,
+      "pct": 1.89,
+      "turnover_rate": 1.39,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
+    },
+    {
       "symbol": "300888",
       "name": "稳健医疗",
-      "price": 28.45,
-      "pct": -1.56,
-      "turnover_rate": 0.43,
+      "price": 28.36,
+      "pct": -1.87,
+      "turnover_rate": 0.48,
       "sw_l1": "美容护理",
       "sw_l2": "个护用品"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-24 14:45:48",
+    "generated_at": "2026-12-24 15:00:49",
     "range": "2026-12-18 ~ 2026-12-23",
     "kpi": {
       "total": 8821,
@@ -273,9 +273,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-24T14:45:33.536258+08:00",
+    "sentiment_at": "2026-12-24T15:00:36.033830+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-24T14:41:37.215619+08:00",
-    "news_at": "2026-12-24 14:45:48"
+    "watchlist_at": "2026-12-24T14:58:25.475662+08:00",
+    "news_at": "2026-12-24 15:00:49"
   }
 }

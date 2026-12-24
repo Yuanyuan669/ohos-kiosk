@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-24T14:26:28+08:00",
+  "generated_at": "2026-12-24T14:46:34+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-24T14:25:28.418834+08:00",
+    "generated_at": "2026-12-24T14:45:33.536258+08:00",
     "date": "2026-12-24",
-    "turnover_yi": 10466.6,
+    "turnover_yi": 11171.0,
     "sentiment_score": 50,
     "sentiment_label": "中性",
-    "up_count": 162,
-    "down_count": 164,
-    "advance_decline_ratio": 0.99,
+    "up_count": 171,
+    "down_count": 154,
+    "advance_decline_ratio": 1.11,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -20,95 +20,95 @@
       "name": "合富中国",
       "price": 12.06,
       "pct": 10.04,
-      "turnover_rate": 7.72,
+      "turnover_rate": 7.74,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
       "symbol": "000657",
       "name": "中钨高新",
-      "price": 33.04,
-      "pct": -4.04,
-      "turnover_rate": 3.06,
+      "price": 33.02,
+      "pct": -4.1,
+      "turnover_rate": 3.25,
       "sw_l1": "有色金属",
       "sw_l2": "小金属"
     },
     {
       "symbol": "600156",
       "name": "华升股份",
-      "price": 5.19,
-      "pct": -3.17,
-      "turnover_rate": 3.95,
+      "price": 5.21,
+      "pct": -2.8,
+      "turnover_rate": 4.2,
       "sw_l1": "纺织服饰",
       "sw_l2": "纺织制造"
+    },
+    {
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 33.61,
+      "pct": -2.18,
+      "turnover_rate": 2.99,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
     },
     {
       "symbol": "002155",
       "name": "湖南黄金",
       "price": 17.83,
       "pct": 2.12,
-      "turnover_rate": 1.09,
+      "turnover_rate": 1.31,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
-    },
-    {
-      "symbol": "300285",
-      "name": "国瓷材料",
-      "price": 35.44,
-      "pct": 1.99,
-      "turnover_rate": 2.2,
-      "sw_l1": "电子",
-      "sw_l2": "电子化学品Ⅱ"
     },
     {
       "symbol": "603530",
       "name": "神马电力",
       "price": 38.23,
       "pct": 1.97,
-      "turnover_rate": 0.9,
+      "turnover_rate": 0.93,
       "sw_l1": "电力设备",
       "sw_l2": "电网设备"
     },
     {
-      "symbol": "300888",
-      "name": "稳健医疗",
-      "price": 28.35,
-      "pct": -1.9,
-      "turnover_rate": 0.4,
-      "sw_l1": "美容护理",
-      "sw_l2": "个护用品"
-    },
-    {
       "symbol": "300803",
       "name": "指南针",
-      "price": 43.6,
-      "pct": 1.8,
-      "turnover_rate": 1.14,
+      "price": 43.61,
+      "pct": 1.82,
+      "turnover_rate": 1.2,
       "sw_l1": "计算机",
       "sw_l2": "软件开发"
     },
     {
       "symbol": "002281",
       "name": "光迅科技",
-      "price": 90.66,
-      "pct": 1.73,
-      "turnover_rate": 2.86,
+      "price": 90.67,
+      "pct": 1.74,
+      "turnover_rate": 3.03,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "000567",
-      "name": "海德股份",
-      "price": 3.87,
-      "pct": -1.53,
-      "turnover_rate": 0.63,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
+      "symbol": "300285",
+      "name": "国瓷材料",
+      "price": 35.33,
+      "pct": 1.67,
+      "turnover_rate": 2.37,
+      "sw_l1": "电子",
+      "sw_l2": "电子化学品Ⅱ"
+    },
+    {
+      "symbol": "300888",
+      "name": "稳健医疗",
+      "price": 28.45,
+      "pct": -1.56,
+      "turnover_rate": 0.43,
+      "sw_l1": "美容护理",
+      "sw_l2": "个护用品"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-24 14:25:44",
+    "generated_at": "2026-12-24 14:45:48",
     "range": "2026-12-18 ~ 2026-12-23",
     "kpi": {
       "total": 8821,
@@ -273,9 +273,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-24T14:25:28.418834+08:00",
+    "sentiment_at": "2026-12-24T14:45:33.536258+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-24T14:21:39.464344+08:00",
-    "news_at": "2026-12-24 14:25:44"
+    "watchlist_at": "2026-12-24T14:41:37.215619+08:00",
+    "news_at": "2026-12-24 14:45:48"
   }
 }

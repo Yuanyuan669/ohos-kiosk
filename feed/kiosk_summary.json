@@ -1,70 +1,18 @@
 {
-  "generated_at": "2026-12-25T16:15:38+08:00",
+  "generated_at": "2026-12-25T19:48:52+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-25T15:38:47.058957+08:00",
+    "generated_at": "2026-12-25T19:41:50.273458+08:00",
     "date": "2026-12-25",
     "turnover_yi": 12351.2,
-    "sentiment_score": 35,
+    "sentiment_score": 45,
     "sentiment_label": "偏冷",
     "up_count": 96,
     "down_count": 233,
     "advance_decline_ratio": 0.41,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3557.74,
-        "pct": -0.72
-      },
-      {
-        "name": "深证成指",
-        "close": 10310.05,
-        "pct": -1.6
-      },
-      {
-        "name": "创业板指",
-        "close": 2189.33,
-        "pct": -2.18
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "保险",
-        "pct": 1.93,
-        "net_in_yi": 12.2
-      },
-      {
-        "name": "银行",
-        "pct": 0.47,
-        "net_in_yi": 28.5
-      },
-      {
-        "name": "港口航运",
-        "pct": 0.37,
-        "net_in_yi": 0.4
-      },
-      {
-        "name": "证券",
-        "pct": 0.24,
-        "net_in_yi": 11.9
-      },
-      {
-        "name": "电池",
-        "pct": 0.17,
-        "net_in_yi": 15.1
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-12-25",
-      "shares_date": "2026-12-24",
-      "is_today": true,
-      "activity": "放量",
-      "ratio_vs_median": 2.15,
-      "tier1_turnover_yi": 124.0,
-      "confirmed_creation_yi": -0.7,
-      "stance": "净赎回",
-      "confidence": "mid"
-    }
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
   "watchlist": [
     {
@@ -160,7 +108,7 @@
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-25 15:40:41",
+    "generated_at": "2026-12-25 19:44:13",
     "range": "2026-12-19 ~ 2026-12-24",
     "kpi": {
       "total": 8469,
@@ -323,9 +271,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-25T15:38:47.058957+08:00",
-    "brief_at": "2026-12-25 15:43:34",
-    "watchlist_at": "2026-12-25T15:32:36.214506+08:00",
-    "news_at": "2026-12-25 15:40:41"
+    "sentiment_at": "2026-12-25T19:41:50.273458+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-12-25T19:32:17.155022+08:00",
+    "news_at": "2026-12-25 19:44:13"
   }
 }

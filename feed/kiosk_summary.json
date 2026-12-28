@@ -1,114 +1,114 @@
 {
-  "generated_at": "2026-12-28T13:06:24+08:00",
+  "generated_at": "2026-12-28T13:26:18+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-28T13:05:25.771879+08:00",
+    "generated_at": "2026-12-28T13:25:18.188113+08:00",
     "date": "2026-12-28",
-    "turnover_yi": 7977.1,
-    "sentiment_score": 40,
+    "turnover_yi": 8513.9,
+    "sentiment_score": 45,
     "sentiment_label": "偏冷",
-    "up_count": 133,
-    "down_count": 193,
-    "advance_decline_ratio": 0.69,
+    "up_count": 139,
+    "down_count": 191,
+    "advance_decline_ratio": 0.73,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
   },
   "watchlist": [
     {
-      "symbol": "002945",
-      "name": "华林证券",
-      "price": 13.26,
-      "pct": -5.01,
-      "turnover_rate": 0.54,
-      "sw_l1": "非银金融",
-      "sw_l2": "证券Ⅱ"
-    },
-    {
       "symbol": "603122",
       "name": "合富中国",
-      "price": 11.54,
-      "pct": -3.83,
-      "turnover_rate": 11.06,
+      "price": 11.38,
+      "pct": -5.17,
+      "turnover_rate": 11.59,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
-      "symbol": "002961",
-      "name": "瑞达期货",
-      "price": 10.44,
-      "pct": -3.78,
-      "turnover_rate": 1.54,
+      "symbol": "002945",
+      "name": "华林证券",
+      "price": 13.42,
+      "pct": -3.87,
+      "turnover_rate": 0.57,
       "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
+      "sw_l2": "证券Ⅱ"
     },
     {
       "symbol": "000712",
       "name": "锦龙股份",
       "price": 6.65,
       "pct": -3.48,
-      "turnover_rate": 2.17,
+      "turnover_rate": 2.34,
       "sw_l1": "非银金融",
       "sw_l2": "证券Ⅱ"
     },
     {
-      "symbol": "002281",
-      "name": "光迅科技",
-      "price": 89.18,
-      "pct": 2.94,
-      "turnover_rate": 2.48,
-      "sw_l1": "通信",
-      "sw_l2": "通信设备"
-    },
-    {
-      "symbol": "002670",
-      "name": "国盛证券",
-      "price": 9.75,
-      "pct": -2.89,
-      "turnover_rate": 0.96,
+      "symbol": "002961",
+      "name": "瑞达期货",
+      "price": 10.51,
+      "pct": -3.13,
+      "turnover_rate": 1.65,
       "sw_l1": "非银金融",
-      "sw_l2": "证券Ⅱ"
+      "sw_l2": "多元金融"
     },
     {
-      "symbol": "300285",
-      "name": "国瓷材料",
-      "price": 34.92,
-      "pct": 2.49,
-      "turnover_rate": 2.04,
-      "sw_l1": "电子",
-      "sw_l2": "电子化学品Ⅱ"
+      "symbol": "600490",
+      "name": "鹏欣资源",
+      "price": 4.64,
+      "pct": -2.52,
+      "turnover_rate": 0.88,
+      "sw_l1": "有色金属",
+      "sw_l2": "工业金属"
     },
     {
-      "symbol": "300803",
-      "name": "指南针",
-      "price": 42.86,
-      "pct": -2.37,
-      "turnover_rate": 1.21,
-      "sw_l1": "计算机",
-      "sw_l2": "软件开发"
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 31.85,
+      "pct": -2.45,
+      "turnover_rate": 1.53,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
+    },
+    {
+      "symbol": "002788",
+      "name": "鹭燕医药",
+      "price": 8.32,
+      "pct": -2.23,
+      "turnover_rate": 1.33,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
     },
     {
       "symbol": "600176",
       "name": "中国巨石",
-      "price": 25.6,
-      "pct": 2.36,
-      "turnover_rate": 1.52,
+      "price": 25.56,
+      "pct": 2.2,
+      "turnover_rate": 1.58,
       "sw_l1": "建筑材料",
       "sw_l2": "玻璃玻纤"
     },
     {
-      "symbol": "002155",
-      "name": "湖南黄金",
-      "price": 16.9,
-      "pct": -2.26,
-      "turnover_rate": 1.03,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
+      "symbol": "300285",
+      "name": "国瓷材料",
+      "price": 34.82,
+      "pct": 2.2,
+      "turnover_rate": 2.18,
+      "sw_l1": "电子",
+      "sw_l2": "电子化学品Ⅱ"
+    },
+    {
+      "symbol": "002670",
+      "name": "国盛证券",
+      "price": 9.83,
+      "pct": -2.09,
+      "turnover_rate": 1.02,
+      "sw_l1": "非银金融",
+      "sw_l2": "证券Ⅱ"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-28 13:05:40",
+    "generated_at": "2026-12-28 13:25:32",
     "range": "2026-12-22 ~ 2026-12-27",
     "kpi": {
       "total": 7848,
@@ -271,9 +271,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-28T13:05:25.771879+08:00",
+    "sentiment_at": "2026-12-28T13:25:18.188113+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-28T13:01:49.595178+08:00",
-    "news_at": "2026-12-28 13:05:40"
+    "watchlist_at": "2026-12-28T13:21:39.523381+08:00",
+    "news_at": "2026-12-28 13:25:32"
   }
 }

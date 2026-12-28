@@ -1,70 +1,18 @@
 {
-  "generated_at": "2026-12-28T15:43:44+08:00",
+  "generated_at": "2026-12-28T19:44:02+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-28T15:37:57.782132+08:00",
+    "generated_at": "2026-12-28T19:37:31.689991+08:00",
     "date": "2026-12-28",
     "turnover_yi": 11412.4,
-    "sentiment_score": 40,
-    "sentiment_label": "偏冷",
+    "sentiment_score": 50,
+    "sentiment_label": "中性",
     "up_count": 147,
     "down_count": 179,
     "advance_decline_ratio": 0.82,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3553.67,
-        "pct": -0.11
-      },
-      {
-        "name": "深证成指",
-        "close": 10274.88,
-        "pct": -0.34
-      },
-      {
-        "name": "创业板指",
-        "close": 2194.4,
-        "pct": 0.23
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "港口航运",
-        "pct": 1.24,
-        "net_in_yi": 5.3
-      },
-      {
-        "name": "军工装备",
-        "pct": 1.18,
-        "net_in_yi": 9.2
-      },
-      {
-        "name": "电池",
-        "pct": 1.14,
-        "net_in_yi": 2.0
-      },
-      {
-        "name": "元件",
-        "pct": 1.14,
-        "net_in_yi": 15.2
-      },
-      {
-        "name": "风电设备",
-        "pct": 1.1,
-        "net_in_yi": 1.8
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-12-28",
-      "shares_date": "2026-12-25",
-      "is_today": true,
-      "activity": "常态",
-      "ratio_vs_median": 0.88,
-      "tier1_turnover_yi": 53.3,
-      "confirmed_creation_yi": 72.5,
-      "stance": "护盘确认",
-      "confidence": "high"
-    }
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
   "watchlist": [
     {
@@ -160,7 +108,7 @@
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-28 15:39:51",
+    "generated_at": "2026-12-28 19:40:16",
     "range": "2026-12-22 ~ 2026-12-27",
     "kpi": {
       "total": 7848,
@@ -323,9 +271,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-28T15:37:57.782132+08:00",
-    "brief_at": "2026-12-28 15:42:50",
-    "watchlist_at": "2026-12-28T15:32:22.525655+08:00",
-    "news_at": "2026-12-28 15:39:51"
+    "sentiment_at": "2026-12-28T19:37:31.689991+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-12-28T19:31:56.290022+08:00",
+    "news_at": "2026-12-28 19:40:16"
   }
 }

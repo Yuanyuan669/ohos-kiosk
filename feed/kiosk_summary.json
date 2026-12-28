@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T09:30:13+08:00",
+  "generated_at": "2026-12-28T10:09:11+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-28T09:29:04.905640+08:00",
+    "generated_at": "2026-12-28T10:08:08.680578+08:00",
     "date": "2026-12-28",
-    "turnover_yi": 104.0,
-    "sentiment_score": 35,
+    "turnover_yi": 4371.3,
+    "sentiment_score": 40,
     "sentiment_label": "偏冷",
-    "up_count": 51,
-    "down_count": 247,
-    "advance_decline_ratio": 0.21,
+    "up_count": 134,
+    "down_count": 193,
+    "advance_decline_ratio": 0.69,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,97 +18,97 @@
     {
       "symbol": "603122",
       "name": "合富中国",
-      "price": 10.8,
-      "pct": -10.0,
-      "turnover_rate": 0.82,
+      "price": 11.32,
+      "pct": -5.67,
+      "turnover_rate": 7.64,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 31.93,
+      "pct": -2.21,
+      "turnover_rate": 0.63,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
+    },
+    {
+      "symbol": "002155",
+      "name": "湖南黄金",
+      "price": 17.0,
+      "pct": -1.68,
+      "turnover_rate": 0.42,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
+    },
+    {
+      "symbol": "601611",
+      "name": "中国核建",
+      "price": 8.63,
+      "pct": 1.65,
+      "turnover_rate": 0.14,
+      "sw_l1": "建筑装饰",
+      "sw_l2": "基础建设"
+    },
+    {
+      "symbol": "600156",
+      "name": "华升股份",
+      "price": 4.96,
+      "pct": 1.64,
+      "turnover_rate": 1.46,
+      "sw_l1": "纺织服饰",
+      "sw_l2": "纺织制造"
+    },
+    {
       "symbol": "000712",
       "name": "锦龙股份",
-      "price": 6.73,
-      "pct": -2.32,
-      "turnover_rate": 0.07,
+      "price": 6.78,
+      "pct": -1.6,
+      "turnover_rate": 1.35,
       "sw_l1": "非银金融",
       "sw_l2": "证券Ⅱ"
     },
     {
-      "symbol": "002961",
-      "name": "瑞达期货",
-      "price": 10.7,
-      "pct": -1.38,
-      "turnover_rate": 0.04,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
-    },
-    {
-      "symbol": "000009",
-      "name": "中国宝安",
-      "price": 6.02,
-      "pct": -1.15,
-      "turnover_rate": 0.0,
-      "sw_l1": "电力设备",
-      "sw_l2": "电池"
-    },
-    {
-      "symbol": "300033",
-      "name": "同花顺",
-      "price": 194.24,
-      "pct": -1.1,
-      "turnover_rate": 0.01,
-      "sw_l1": "计算机",
-      "sw_l2": "软件开发"
-    },
-    {
-      "symbol": "688183",
-      "name": "生益电子",
-      "price": 66.3,
-      "pct": -1.09,
-      "turnover_rate": 0.01,
+      "symbol": "002384",
+      "name": "东山精密",
+      "price": 63.2,
+      "pct": -1.27,
+      "turnover_rate": 1.35,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
-      "symbol": "002423",
-      "name": "中粮资本",
-      "price": 8.86,
-      "pct": -1.01,
-      "turnover_rate": 0.0,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
-    },
-    {
-      "symbol": "000657",
-      "name": "中钨高新",
-      "price": 31.81,
-      "pct": -0.97,
-      "turnover_rate": 0.01,
+      "symbol": "601899",
+      "name": "紫金矿业",
+      "price": 24.55,
+      "pct": -1.25,
+      "turnover_rate": 0.18,
       "sw_l1": "有色金属",
-      "sw_l2": "小金属"
+      "sw_l2": "工业金属"
     },
     {
-      "symbol": "002142",
-      "name": "宁波银行",
-      "price": 36.0,
-      "pct": 0.87,
-      "turnover_rate": 0.0,
-      "sw_l1": "银行",
-      "sw_l2": "城商行Ⅱ"
+      "symbol": "600737",
+      "name": "中粮糖业",
+      "price": 11.81,
+      "pct": 1.2,
+      "turnover_rate": 0.17,
+      "sw_l1": "农林牧渔",
+      "sw_l2": "农产品加工"
     },
     {
-      "symbol": "001236",
-      "name": "弘业期货",
-      "price": 6.08,
-      "pct": -0.82,
-      "turnover_rate": 0.01,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
+      "symbol": "002788",
+      "name": "鹭燕医药",
+      "price": 8.41,
+      "pct": -1.18,
+      "turnover_rate": 0.69,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-28 09:29:27",
+    "generated_at": "2026-12-28 10:08:23",
     "range": "2026-12-22 ~ 2026-12-27",
     "kpi": {
       "total": 7848,
@@ -271,9 +271,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-28T09:29:04.905640+08:00",
+    "sentiment_at": "2026-12-28T10:08:08.680578+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-28T09:27:26.518708+08:00",
-    "news_at": "2026-12-28 09:29:27"
+    "watchlist_at": "2026-12-28T10:01:55.202787+08:00",
+    "news_at": "2026-12-28 10:08:23"
   }
 }

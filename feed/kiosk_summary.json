@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T14:35:21+08:00",
+  "generated_at": "2026-12-29T14:46:52+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-29T14:33:18.107502+08:00",
+    "generated_at": "2026-12-29T14:45:52.750876+08:00",
     "date": "2026-12-29",
-    "turnover_yi": 10508.5,
-    "sentiment_score": 50,
-    "sentiment_label": "中性",
-    "up_count": 155,
-    "down_count": 171,
-    "advance_decline_ratio": 0.91,
+    "turnover_yi": 10950.7,
+    "sentiment_score": 45,
+    "sentiment_label": "偏冷",
+    "up_count": 148,
+    "down_count": 177,
+    "advance_decline_ratio": 0.84,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -18,97 +18,97 @@
     {
       "symbol": "600988",
       "name": "赤峰黄金",
-      "price": 33.23,
-      "pct": 4.66,
-      "turnover_rate": 2.97,
+      "price": 33.19,
+      "pct": 4.54,
+      "turnover_rate": 3.04,
       "sw_l1": "有色金属",
       "sw_l2": "贵金属"
     },
     {
       "symbol": "002384",
       "name": "东山精密",
-      "price": 66.67,
-      "pct": 3.57,
-      "turnover_rate": 6.54,
+      "price": 66.6,
+      "pct": 3.46,
+      "turnover_rate": 6.83,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
       "symbol": "603122",
       "name": "合富中国",
-      "price": 11.66,
-      "pct": 3.19,
-      "turnover_rate": 14.35,
+      "price": 11.65,
+      "pct": 3.1,
+      "turnover_rate": 14.65,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
-    },
-    {
-      "symbol": "300308",
-      "name": "中际旭创",
-      "price": 380.33,
-      "pct": 3.06,
-      "turnover_rate": 3.02,
-      "sw_l1": "通信",
-      "sw_l2": "通信设备"
     },
     {
       "symbol": "000009",
       "name": "中国宝安",
       "price": 5.88,
       "pct": -2.81,
-      "turnover_rate": 0.68,
+      "turnover_rate": 0.71,
       "sw_l1": "电力设备",
       "sw_l2": "电池"
     },
     {
       "symbol": "002142",
       "name": "宁波银行",
-      "price": 36.38,
-      "pct": 2.45,
-      "turnover_rate": 0.6,
+      "price": 36.47,
+      "pct": 2.7,
+      "turnover_rate": 0.66,
       "sw_l1": "银行",
       "sw_l2": "城商行Ⅱ"
     },
     {
+      "symbol": "300308",
+      "name": "中际旭创",
+      "price": 378.34,
+      "pct": 2.53,
+      "turnover_rate": 3.18,
+      "sw_l1": "通信",
+      "sw_l2": "通信设备"
+    },
+    {
       "symbol": "002670",
       "name": "国盛证券",
-      "price": 10.04,
-      "pct": 2.24,
-      "turnover_rate": 1.18,
+      "price": 10.03,
+      "pct": 2.14,
+      "turnover_rate": 1.21,
       "sw_l1": "非银金融",
       "sw_l2": "证券Ⅱ"
     },
     {
-      "symbol": "603530",
-      "name": "神马电力",
-      "price": 36.13,
-      "pct": -1.93,
-      "turnover_rate": 0.38,
-      "sw_l1": "电力设备",
-      "sw_l2": "电网设备"
-    },
-    {
       "symbol": "000567",
       "name": "海德股份",
-      "price": 3.73,
-      "pct": -1.84,
-      "turnover_rate": 0.59,
+      "price": 3.72,
+      "pct": -2.11,
+      "turnover_rate": 0.63,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     },
     {
-      "symbol": "002155",
-      "name": "湖南黄金",
-      "price": 17.2,
-      "pct": 1.47,
-      "turnover_rate": 1.26,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
+      "symbol": "603530",
+      "name": "神马电力",
+      "price": 36.1,
+      "pct": -2.01,
+      "turnover_rate": 0.43,
+      "sw_l1": "电力设备",
+      "sw_l2": "电网设备"
+    },
+    {
+      "symbol": "002807",
+      "name": "江阴银行",
+      "price": 4.36,
+      "pct": 1.63,
+      "turnover_rate": 2.06,
+      "sw_l1": "银行",
+      "sw_l2": "农商行Ⅱ"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-29 14:33:34",
+    "generated_at": "2026-12-29 14:46:07",
     "range": "2026-12-23 ~ 2026-12-28",
     "kpi": {
       "total": 7235,
@@ -271,9 +271,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-29T14:33:18.107502+08:00",
+    "sentiment_at": "2026-12-29T14:45:52.750876+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-29T14:28:29.586202+08:00",
-    "news_at": "2026-12-29 14:33:34"
+    "watchlist_at": "2026-12-29T14:41:39.710263+08:00",
+    "news_at": "2026-12-29 14:46:07"
   }
 }

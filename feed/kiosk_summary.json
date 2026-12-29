@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T10:26:39+08:00",
+  "generated_at": "2026-12-29T10:46:38+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-29T10:25:40.313793+08:00",
+    "generated_at": "2026-12-29T10:45:38.453006+08:00",
     "date": "2026-12-29",
-    "turnover_yi": 4766.3,
-    "sentiment_score": 35,
+    "turnover_yi": 5752.7,
+    "sentiment_score": 40,
     "sentiment_label": "偏冷",
-    "up_count": 93,
-    "down_count": 239,
-    "advance_decline_ratio": 0.39,
+    "up_count": 111,
+    "down_count": 217,
+    "advance_decline_ratio": 0.51,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -20,95 +20,95 @@
       "name": "合富中国",
       "price": 11.88,
       "pct": 5.13,
-      "turnover_rate": 10.26,
+      "turnover_rate": 10.96,
       "sw_l1": "医药生物",
       "sw_l2": "医药商业"
     },
     {
-      "symbol": "000009",
-      "name": "中国宝安",
-      "price": 5.82,
-      "pct": -3.8,
-      "turnover_rate": 0.39,
-      "sw_l1": "电力设备",
-      "sw_l2": "电池"
-    },
-    {
-      "symbol": "600773",
-      "name": "西藏城投",
-      "price": 6.66,
-      "pct": -2.92,
-      "turnover_rate": 0.61,
-      "sw_l1": "房地产",
-      "sw_l2": "房地产开发"
-    },
-    {
       "symbol": "300308",
       "name": "中际旭创",
-      "price": 379.52,
-      "pct": 2.85,
-      "turnover_rate": 1.23,
+      "price": 386.78,
+      "pct": 4.81,
+      "turnover_rate": 1.89,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "000567",
-      "name": "海德股份",
-      "price": 3.71,
-      "pct": -2.37,
-      "turnover_rate": 0.27,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
+      "symbol": "000009",
+      "name": "中国宝安",
+      "price": 5.86,
+      "pct": -3.14,
+      "turnover_rate": 0.45,
+      "sw_l1": "电力设备",
+      "sw_l2": "电池"
     },
     {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 68.44,
-      "pct": 2.33,
-      "turnover_rate": 0.42,
+      "price": 68.68,
+      "pct": 2.69,
+      "turnover_rate": 0.66,
       "sw_l1": "电子",
       "sw_l2": "元件"
     },
     {
-      "symbol": "002945",
-      "name": "华林证券",
-      "price": 13.19,
-      "pct": -2.15,
-      "turnover_rate": 0.19,
-      "sw_l1": "非银金融",
-      "sw_l2": "证券Ⅱ"
+      "symbol": "002384",
+      "name": "东山精密",
+      "price": 65.95,
+      "pct": 2.45,
+      "turnover_rate": 3.09,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
     },
     {
-      "symbol": "600490",
-      "name": "鹏欣资源",
-      "price": 4.56,
-      "pct": -1.94,
-      "turnover_rate": 0.38,
-      "sw_l1": "有色金属",
-      "sw_l2": "工业金属"
+      "symbol": "002281",
+      "name": "光迅科技",
+      "price": 90.67,
+      "pct": 2.13,
+      "turnover_rate": 1.68,
+      "sw_l1": "通信",
+      "sw_l2": "通信设备"
     },
     {
       "symbol": "603530",
       "name": "神马电力",
-      "price": 36.16,
-      "pct": -1.85,
-      "turnover_rate": 0.17,
+      "price": 36.15,
+      "pct": -1.87,
+      "turnover_rate": 0.2,
       "sw_l1": "电力设备",
       "sw_l2": "电网设备"
     },
     {
-      "symbol": "000987",
-      "name": "越秀资本",
-      "price": 6.45,
-      "pct": -1.68,
-      "turnover_rate": 0.13,
-      "sw_l1": "非银金融",
-      "sw_l2": "多元金融"
+      "symbol": "600156",
+      "name": "华升股份",
+      "price": 5.04,
+      "pct": 1.61,
+      "turnover_rate": 1.57,
+      "sw_l1": "纺织服饰",
+      "sw_l2": "纺织制造"
+    },
+    {
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 32.25,
+      "pct": 1.57,
+      "turnover_rate": 1.39,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
+    },
+    {
+      "symbol": "600773",
+      "name": "西藏城投",
+      "price": 6.76,
+      "pct": -1.46,
+      "turnover_rate": 0.76,
+      "sw_l1": "房地产",
+      "sw_l2": "房地产开发"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-29 10:25:53",
+    "generated_at": "2026-12-29 10:45:52",
     "range": "2026-12-23 ~ 2026-12-28",
     "kpi": {
       "total": 7235,
@@ -271,9 +271,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-29T10:25:40.313793+08:00",
+    "sentiment_at": "2026-12-29T10:45:38.453006+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-29T10:21:35.879250+08:00",
-    "news_at": "2026-12-29 10:25:53"
+    "watchlist_at": "2026-12-29T10:41:37.048993+08:00",
+    "news_at": "2026-12-29 10:45:52"
   }
 }

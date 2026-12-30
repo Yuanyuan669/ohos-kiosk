@@ -1,71 +1,20 @@
 {
-  "generated_at": "2026-12-30T15:44:33+08:00",
+  "generated_at": "2026-12-30T19:44:20+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-30T15:38:57.008443+08:00",
+    "generated_at": "2026-12-30T19:38:14.320980+08:00",
     "date": "2026-12-30",
     "turnover_yi": 12577.9,
-    "sentiment_score": 60,
-    "sentiment_label": "中性",
+    "sentiment_score": 70,
+    "sentiment_label": "偏热",
     "up_count": 202,
     "down_count": 127,
     "advance_decline_ratio": 1.59,
-    "indices": [
-      {
-        "name": "上证指数",
-        "close": 3583.57,
-        "pct": 0.59
-      },
-      {
-        "name": "深证成指",
-        "close": 10324.18,
-        "pct": 0.06
-      },
-      {
-        "name": "创业板指",
-        "close": 2195.34,
-        "pct": -0.19
-      }
-    ],
-    "top_sectors": [
-      {
-        "name": "小金属",
-        "pct": 2.13,
-        "net_in_yi": 11.2
-      },
-      {
-        "name": "港口航运",
-        "pct": 1.82,
-        "net_in_yi": 4.2
-      },
-      {
-        "name": "保险",
-        "pct": 1.49,
-        "net_in_yi": 11.7
-      },
-      {
-        "name": "电池",
-        "pct": 1.33,
-        "net_in_yi": 35.6
-      },
-      {
-        "name": "钢铁",
-        "pct": 1.05,
-        "net_in_yi": 7.2
-      }
-    ],
-    "nation_team": {
-      "turnover_date": "2026-12-30",
-      "shares_date": "2026-12-29",
-      "is_today": true,
-      "activity": "常态",
-      "ratio_vs_median": 1.0,
-      "tier1_turnover_yi": 60.9,
-      "confirmed_creation_yi": -2.0,
-      "stance": "净赎回",
-      "confidence": "mid"
-    }
+    "indices": [],
+    "top_sectors": [],
+    "nation_team": null
   },
+  "watchlist_total": 59,
   "watchlist": [
     {
       "symbol": "603122",
@@ -160,7 +109,7 @@
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-30 15:40:48",
+    "generated_at": "2026-12-30 19:40:35",
     "range": "2026-12-24 ~ 2026-12-29",
     "kpi": {
       "total": 7053,
@@ -176,6 +125,7 @@
         "ts": "2026-12-27 21:18",
         "source": "财联社",
         "title": "中信建投：算力网是当前“六张网”中景气最强的建设方向",
+        "url": "",
         "impact": 0.787,
         "sentiment": 0.857,
         "theme": true,
@@ -187,6 +137,7 @@
         "ts": "2026-12-28 21:43",
         "source": "财联社",
         "title": "【风口研报·洞察】歼-10CE再落海外订单，军贸第二增长曲线加速兑现，分析师指出国际军贸价格普遍较内需价格溢价50%以上，订单放量对产业链利润率与估值体系均有望形成正向拉动；主动ETF在买什么",
+        "url": "",
         "impact": 0.77,
         "sentiment": 0.84,
         "theme": true,
@@ -198,6 +149,7 @@
         "ts": "2026-12-29 20:19",
         "source": "东财全球资讯",
         "title": "京东方A：下属墨西哥工厂发生火灾事故 预计直接财产损失不超6500万美元",
+        "url": "https://finance.eastmoney.com/a/202612293966995967.html",
         "impact": 0.766,
         "sentiment": -0.765,
         "theme": true,
@@ -209,6 +161,7 @@
         "ts": "2026-12-24 16:35",
         "source": "东财全球资讯",
         "title": "兆易创新：实控人朱一明12月14日至12月24日期间增持456.48万股 累计增持金额约10.11亿元",
+        "url": "https://finance.eastmoney.com/a/202612243963385241.html",
         "impact": 0.766,
         "sentiment": 0.765,
         "theme": true,
@@ -220,6 +173,7 @@
         "ts": "2026-12-29 19:43",
         "source": "东财全球资讯",
         "title": "*ST益通：因涉嫌信息披露违法违规被证监会立案调查",
+        "url": "https://finance.eastmoney.com/a/202612293966967377.html",
         "impact": 0.764,
         "sentiment": -0.857,
         "theme": true,
@@ -231,6 +185,7 @@
         "ts": "2026-12-25 18:18",
         "source": "东财全球资讯",
         "title": "精艺股份：涉嫌信息披露违法违规 被证监会立案",
+        "url": "https://finance.eastmoney.com/a/202612253964429136.html",
         "impact": 0.76,
         "sentiment": -0.84,
         "theme": true,
@@ -242,6 +197,7 @@
         "ts": "2026-12-24 19:47",
         "source": "富途牛牛",
         "title": "工商银行：向特定对象发行A股股票完成，募集资金总额1000亿元",
+        "url": "https://news.futunn.com/flash/1008245392/icbc-completion-of-private-placement-of-a-shares-to-specific",
         "impact": 0.759,
         "sentiment": 0.875,
         "theme": true,
@@ -253,6 +209,7 @@
         "ts": "2026-12-26 11:05",
         "source": "东财全球资讯",
         "title": "天元智能控股上海科哲 深化半导体阀门布局",
+        "url": "https://finance.eastmoney.com/a/202612263964911461.html",
         "impact": 0.754,
         "sentiment": 0.815,
         "theme": true,
@@ -323,9 +280,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-30T15:38:57.008443+08:00",
-    "brief_at": "2026-12-30 15:43:39",
-    "watchlist_at": "2026-12-30T15:32:29.844741+08:00",
-    "news_at": "2026-12-30 15:40:48"
+    "sentiment_at": "2026-12-30T19:38:14.320980+08:00",
+    "brief_at": "",
+    "watchlist_at": "2026-12-30T19:31:45.893862+08:00",
+    "news_at": "2026-12-30 19:40:35"
   }
 }

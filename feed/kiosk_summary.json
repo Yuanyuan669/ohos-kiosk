@@ -1,114 +1,114 @@
 {
-  "generated_at": "2026-12-30T09:30:09+08:00",
+  "generated_at": "2026-12-30T10:09:20+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-30T09:29:03.394052+08:00",
+    "generated_at": "2026-12-30T10:08:17.741269+08:00",
     "date": "2026-12-30",
-    "turnover_yi": 95.1,
-    "sentiment_score": 35,
+    "turnover_yi": 4471.1,
+    "sentiment_score": 40,
     "sentiment_label": "偏冷",
-    "up_count": 69,
-    "down_count": 233,
-    "advance_decline_ratio": 0.3,
+    "up_count": 132,
+    "down_count": 199,
+    "advance_decline_ratio": 0.66,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
   },
   "watchlist": [
     {
-      "symbol": "002155",
-      "name": "湖南黄金",
-      "price": 16.82,
-      "pct": -2.44,
-      "turnover_rate": 0.02,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
+      "symbol": "603122",
+      "name": "合富中国",
+      "price": 10.57,
+      "pct": -9.89,
+      "turnover_rate": 7.79,
+      "sw_l1": "医药生物",
+      "sw_l2": "医药商业"
     },
     {
-      "symbol": "300308",
-      "name": "中际旭创",
-      "price": 376.0,
-      "pct": -1.65,
-      "turnover_rate": 0.02,
-      "sw_l1": "通信",
-      "sw_l2": "通信设备"
+      "symbol": "002647",
+      "name": "仁东控股",
+      "price": 4.91,
+      "pct": -5.21,
+      "turnover_rate": 1.47,
+      "sw_l1": "非银金融",
+      "sw_l2": "多元金融"
     },
     {
-      "symbol": "600988",
-      "name": "赤峰黄金",
-      "price": 32.68,
-      "pct": -1.57,
-      "turnover_rate": 0.03,
-      "sw_l1": "有色金属",
-      "sw_l2": "贵金属"
+      "symbol": "600156",
+      "name": "华升股份",
+      "price": 4.8,
+      "pct": -4.38,
+      "turnover_rate": 1.61,
+      "sw_l1": "纺织服饰",
+      "sw_l2": "纺织制造"
     },
     {
-      "symbol": "601899",
-      "name": "紫金矿业",
-      "price": 24.15,
-      "pct": -1.43,
-      "turnover_rate": 0.01,
-      "sw_l1": "有色金属",
-      "sw_l2": "工业金属"
-    },
-    {
-      "symbol": "002384",
-      "name": "东山精密",
-      "price": 66.17,
-      "pct": -1.37,
-      "turnover_rate": 0.05,
-      "sw_l1": "电子",
-      "sw_l2": "元件"
-    },
-    {
-      "symbol": "002281",
-      "name": "光迅科技",
-      "price": 88.85,
-      "pct": -1.21,
-      "turnover_rate": 0.02,
-      "sw_l1": "通信",
-      "sw_l2": "通信设备"
-    },
-    {
-      "symbol": "000657",
-      "name": "中钨高新",
-      "price": 32.39,
-      "pct": -1.13,
-      "turnover_rate": 0.01,
-      "sw_l1": "有色金属",
-      "sw_l2": "小金属"
-    },
-    {
-      "symbol": "300285",
-      "name": "国瓷材料",
-      "price": 34.41,
-      "pct": -1.09,
-      "turnover_rate": 0.01,
-      "sw_l1": "电子",
-      "sw_l2": "电子化学品Ⅱ"
-    },
-    {
-      "symbol": "600490",
-      "name": "鹏欣资源",
-      "price": 4.61,
-      "pct": -1.07,
-      "turnover_rate": 0.01,
-      "sw_l1": "有色金属",
-      "sw_l2": "工业金属"
+      "symbol": "601611",
+      "name": "中国核建",
+      "price": 8.99,
+      "pct": 3.69,
+      "turnover_rate": 0.9,
+      "sw_l1": "建筑装饰",
+      "sw_l2": "基础建设"
     },
     {
       "symbol": "688183",
       "name": "生益电子",
-      "price": 67.0,
-      "pct": -0.99,
-      "turnover_rate": 0.01,
+      "price": 65.25,
+      "pct": -3.58,
+      "turnover_rate": 0.34,
       "sw_l1": "电子",
       "sw_l2": "元件"
+    },
+    {
+      "symbol": "300308",
+      "name": "中际旭创",
+      "price": 370.84,
+      "pct": -3.0,
+      "turnover_rate": 0.77,
+      "sw_l1": "通信",
+      "sw_l2": "通信设备"
+    },
+    {
+      "symbol": "002384",
+      "name": "东山精密",
+      "price": 65.13,
+      "pct": -2.92,
+      "turnover_rate": 1.78,
+      "sw_l1": "电子",
+      "sw_l2": "元件"
+    },
+    {
+      "symbol": "300285",
+      "name": "国瓷材料",
+      "price": 33.79,
+      "pct": -2.87,
+      "turnover_rate": 0.78,
+      "sw_l1": "电子",
+      "sw_l2": "电子化学品Ⅱ"
+    },
+    {
+      "symbol": "600988",
+      "name": "赤峰黄金",
+      "price": 32.42,
+      "pct": -2.35,
+      "turnover_rate": 0.65,
+      "sw_l1": "有色金属",
+      "sw_l2": "贵金属"
+    },
+    {
+      "symbol": "002961",
+      "name": "瑞达期货",
+      "price": 10.46,
+      "pct": -2.24,
+      "turnover_rate": 0.29,
+      "sw_l1": "非银金融",
+      "sw_l2": "多元金融"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-30 09:29:22",
+    "generated_at": "2026-12-30 10:08:32",
     "range": "2026-12-24 ~ 2026-12-29",
     "kpi": {
       "total": 7053,
@@ -271,9 +271,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-30T09:29:03.394052+08:00",
+    "sentiment_at": "2026-12-30T10:08:17.741269+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-30T09:27:22.600895+08:00",
-    "news_at": "2026-12-30 09:29:22"
+    "watchlist_at": "2026-12-30T10:01:45.816652+08:00",
+    "news_at": "2026-12-30 10:08:32"
   }
 }

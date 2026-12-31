@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T13:27:22+08:00",
+  "generated_at": "2026-12-31T13:47:23+08:00",
   "market": {
     "ok": true,
-    "generated_at": "2026-12-31T13:25:56.309155+08:00",
+    "generated_at": "2026-12-31T13:46:03.592422+08:00",
     "date": "2026-12-31",
-    "turnover_yi": 8961.6,
+    "turnover_yi": 9634.6,
     "sentiment_score": 65,
     "sentiment_label": "偏热",
-    "up_count": 238,
-    "down_count": 91,
-    "advance_decline_ratio": 2.62,
+    "up_count": 241,
+    "down_count": 86,
+    "advance_decline_ratio": 2.8,
     "indices": [],
     "top_sectors": [],
     "nation_team": null
@@ -19,97 +19,97 @@
     {
       "symbol": "601899",
       "name": "紫金矿业",
-      "price": 26.8,
-      "pct": 7.89,
-      "turnover_rate": 1.69,
+      "price": 27.11,
+      "pct": 9.14,
+      "turnover_rate": 1.93,
       "sw_l1": "有色金属",
       "sw_l2": "工业金属"
     },
     {
-      "symbol": "600156",
-      "name": "华升股份",
-      "price": 4.9,
-      "pct": 4.26,
-      "turnover_rate": 3.65,
-      "sw_l1": "纺织服饰",
-      "sw_l2": "纺织制造"
-    },
-    {
       "symbol": "002647",
       "name": "仁东控股",
-      "price": 5.04,
-      "pct": 3.49,
-      "turnover_rate": 2.6,
+      "price": 5.03,
+      "pct": 3.29,
+      "turnover_rate": 2.77,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
     },
     {
+      "symbol": "600156",
+      "name": "华升股份",
+      "price": 4.85,
+      "pct": 3.19,
+      "turnover_rate": 3.84,
+      "sw_l1": "纺织服饰",
+      "sw_l2": "纺织制造"
+    },
+    {
       "symbol": "002670",
       "name": "国盛证券",
-      "price": 10.21,
-      "pct": 2.92,
-      "turnover_rate": 1.41,
+      "price": 10.22,
+      "pct": 3.02,
+      "turnover_rate": 1.47,
       "sw_l1": "非银金融",
       "sw_l2": "证券Ⅱ"
     },
     {
       "symbol": "600490",
       "name": "鹏欣资源",
-      "price": 4.78,
-      "pct": 2.8,
-      "turnover_rate": 1.7,
+      "price": 4.79,
+      "pct": 3.01,
+      "turnover_rate": 1.77,
       "sw_l1": "有色金属",
       "sw_l2": "工业金属"
     },
     {
-      "symbol": "002966",
-      "name": "苏州银行",
-      "price": 9.51,
-      "pct": -1.96,
-      "turnover_rate": 0.76,
-      "sw_l1": "银行",
-      "sw_l2": "城商行Ⅱ"
+      "symbol": "600773",
+      "name": "西藏城投",
+      "price": 6.83,
+      "pct": 2.25,
+      "turnover_rate": 1.07,
+      "sw_l1": "房地产",
+      "sw_l2": "房地产开发"
     },
     {
-      "symbol": "300803",
-      "name": "指南针",
-      "price": 44.11,
-      "pct": 1.85,
-      "turnover_rate": 1.34,
-      "sw_l1": "计算机",
-      "sw_l2": "软件开发"
+      "symbol": "002966",
+      "name": "苏州银行",
+      "price": 9.5,
+      "pct": -2.06,
+      "turnover_rate": 0.81,
+      "sw_l1": "银行",
+      "sw_l2": "城商行Ⅱ"
     },
     {
       "symbol": "300308",
       "name": "中际旭创",
-      "price": 361.67,
-      "pct": -1.79,
-      "turnover_rate": 1.44,
+      "price": 360.67,
+      "pct": -2.06,
+      "turnover_rate": 1.62,
       "sw_l1": "通信",
       "sw_l2": "通信设备"
     },
     {
-      "symbol": "002948",
-      "name": "青岛银行",
-      "price": 6.57,
-      "pct": -1.65,
-      "turnover_rate": 0.86,
-      "sw_l1": "银行",
-      "sw_l2": "城商行Ⅱ"
-    },
-    {
       "symbol": "000617",
       "name": "中油资本",
-      "price": 6.18,
-      "pct": 1.64,
-      "turnover_rate": 0.25,
+      "price": 6.2,
+      "pct": 1.97,
+      "turnover_rate": 0.29,
       "sw_l1": "非银金融",
       "sw_l2": "多元金融"
+    },
+    {
+      "symbol": "002948",
+      "name": "青岛银行",
+      "price": 6.56,
+      "pct": -1.8,
+      "turnover_rate": 0.92,
+      "sw_l1": "银行",
+      "sw_l2": "城商行Ⅱ"
     }
   ],
   "news": {
     "ok": true,
-    "generated_at": "2026-12-31 13:26:11",
+    "generated_at": "2026-12-31 13:46:18",
     "range": "2026-12-25 ~ 2026-12-30",
     "kpi": {
       "total": 7064,
@@ -280,9 +280,9 @@
   },
   "status": {
     "ok": true,
-    "sentiment_at": "2026-12-31T13:25:56.309155+08:00",
+    "sentiment_at": "2026-12-31T13:46:03.592422+08:00",
     "brief_at": "",
-    "watchlist_at": "2026-12-31T13:21:33.996456+08:00",
-    "news_at": "2026-12-31 13:26:11"
+    "watchlist_at": "2026-12-31T13:41:32.923400+08:00",
+    "news_at": "2026-12-31 13:46:18"
   }
 }
